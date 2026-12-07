@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>天宇點將錄・像素譜 · Tianyu Pixel Roster</title>
+<meta name="description" content="天宇布袋戲角色的 HD-2D 像素精靈與絕招動畫圖鑑，附遊戲用精靈圖表。非官方同人作品。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<aside id="side">
+  <header>
+    <a class="lobby" href="https://ywchen0711.github.io/">← Pixel Playground</a>
+    <h1>天宇點將錄<small>像素譜</small></h1>
+    <input id="search" type="search" placeholder="搜尋角色或絕招">
+    <div id="tabs"></div>
+  </header>
+  <ul id="list"></ul>
+  <footer>天宇布袋戲非官方同人作品，人物屬天宇布袋戲（黃文耀）。像素圖依文字描述以 PixelLab 繪製，非官方美術。虛線框的招式為自擬，非原作招式。</footer>
+</aside>
+<section id="info">
+  <div class="head"><h2 id="name"></h2><span id="tier"></span></div>
+  <p id="title"></p>
+  <p id="look"></p>
+  <div id="moves"></div>
+  <div class="tools">
+    <button id="face" title="轉向（F）">⇆ 轉向</button>
+    <button id="auto" title="自動輪播（A）">▶ 輪播</button>
+    <a id="dl" download>⬇ 精靈圖表</a>
+  </div>
+</section>
+<button id="menu" aria-label="角色列表">☰</button>
+<script src="/hub.js" defer></script>
+<script src="js/vendor/phaser.min.js"></script>
+<script src="js/viewer.js"></script>
+</body>
+</html>

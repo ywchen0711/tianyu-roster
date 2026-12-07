@@ -1,0 +1,2159 @@
+{
+ "style": "Chinese wuxia glove-puppet drama (budaixi) style character, slightly large head, wide flowing sleeves, long robe to the ground, ornate and readable silhouette",
+ "factions": [
+  {
+   "id": "zhengdao",
+   "name": "天宇正道"
+  },
+  {
+   "id": "longzu",
+   "name": "龍族"
+  },
+  {
+   "id": "yinjie",
+   "name": "陰界・毒蛇門・刀劍"
+  },
+  {
+   "id": "sansheng",
+   "name": "三聖五皇"
+  },
+  {
+   "id": "changcheng",
+   "name": "時空長城"
+  },
+  {
+   "id": "zuiren",
+   "name": "六大罪人"
+  },
+  {
+   "id": "houqi",
+   "name": "後期名角"
+  }
+ ],
+ "characters": [
+  {
+   "id": "liangjuanshu",
+   "name": "兩卷書",
+   "title": "紅雲驕子・真佛大弟子",
+   "faction": "zhengdao",
+   "tier": "A",
+   "pixellab": "eb1fe2e8-a187-40e6-aacd-9fbbf5d1324d",
+   "animmap": {
+    "idle": "battle_idle",
+    "hurt": "hit",
+    "death": "fall",
+    "m1": "skill"
+   },
+   "look": "紅白相間的頭髮，一身紅衣，背上背著天、地兩卷書，手持書卷，有時撐華麗的萬年紅傘。",
+   "attack": "書捲擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "紅雲一氣",
+     "fx": "qi",
+     "color": "#ff5040",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "萬道紅雲",
+     "fx": "rain",
+     "color": "#ff3828",
+     "action": "raises the book scroll high overhead and sweeps it down in a wide arc, red qi swirling around him, robes and hair flaring outward, then thrusts both hands forward"
+    },
+    {
+     "key": "m3",
+     "name": "純陽化體",
+     "fx": "aura",
+     "color": "#ffd060",
+     "action": "plants his feet, presses palms together, golden qi bursts out from his body and an afterimage of himself splits off to each side, then he settles back into stance"
+    },
+    {
+     "key": "m4",
+     "name": "紅傘開殺",
+     "fx": "slash",
+     "color": "#ff6050",
+     "action": "opens a large ornate red parasol with a snap, spins it once in front of him and lunges forward thrusting the parasol tip like a spear"
+    }
+   ]
+  },
+  {
+   "id": "shanchuanzhifu",
+   "name": "山川之父",
+   "title": "黑反天・時空長城真正首腦",
+   "faction": "changcheng",
+   "tier": "A",
+   "pixellab": "1b5f28a6-04b4-4c4f-a56d-6952be5e5e9d",
+   "look": "面容奇異恐怖，身軀佝僂，悲傷時發出「啊嗚啊嗚」的悲鳴；原本性情敦厚，被父親下藥改變外貌與性格。持滅佛鬼叉。",
+   "attack": "鬼叉突刺",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "滅佛鬼叉",
+     "fx": "throw",
+     "color": "#9a60ff",
+     "action": "rears back hunched and hurls the long black three-pronged trident forward with all his strength, then it flies back into his hand"
+    },
+    {
+     "key": "m2",
+     "name": "黑淵秘錄",
+     "fx": "aura",
+     "color": "#6a30c0",
+     "action": "hunches lower, dark purple energy rises from the ground around him, he spreads his arms and howls, a wave of shadow bursts outward"
+    },
+    {
+     "key": "m3",
+     "name": "啊嗚悲鳴",
+     "fx": "burst",
+     "color": "#c080ff",
+     "action": "throws his head back and wails in grief, body shaking, a ripple of sound and dark force pushes out from him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "mokong",
+   "name": "魔空",
+   "title": "時空長城城主（山川之父受困期間）",
+   "faction": "changcheng",
+   "tier": "B",
+   "pixellab": "500dd763-4e11-43b8-83e0-66915e1ec2a4",
+   "look": "束髮五彩，食浴火鳳凰而成童顏不老之軀；以白骨鳥（七彩鳳凰遺骸）監視。首創大披肩造型的戲偶。",
+   "attack": "魔掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "萬幻魔體",
+     "fx": "aura",
+     "color": "#ff4070",
+     "action": "spreads the huge cape wide, his body flickers and splits into several shifting phantom images that merge back together"
+    },
+    {
+     "key": "m2",
+     "name": "鳳凰浴火",
+     "fx": "burst",
+     "color": "#ff8030",
+     "action": "crouches and leaps up with arms raised, multicoloured flames burst around him like phoenix wings, then lands",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "白骨鳥",
+     "fx": "throw",
+     "color": "#e8e0d0",
+     "action": "flings one arm forward releasing a bone-white bird spirit that shoots ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "lanxia",
+   "name": "藍霞卜萬年",
+   "title": "時空長城軍師・甲魚十八智之首",
+   "faction": "changcheng",
+   "tier": "C",
+   "pixellab": "3a4529dd-25ae-4217-817b-82cae394e95a",
+   "look": "未找到外觀文字（推想：與紅雲相對的藍色系）。戲迷印象：帥、彈指聲。",
+   "attack": "彈指",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "送終三步行",
+     "fx": "slash",
+     "color": "#60a0ff",
+     "action": "takes three slow deliberate steps forward while staring ahead, on the third step snaps his fingers and a cold flash strikes"
+    },
+    {
+     "key": "m2",
+     "name": "暴風雪冰枯血",
+     "fx": "rain",
+     "color": "#a0e0ff",
+     "action": "raises the fan overhead and swirls it, an icy blizzard whirls around him, then he sweeps the fan forward"
+    },
+    {
+     "key": "m3",
+     "name": "地支噴泉",
+     "fx": "burst",
+     "color": "#3070e0",
+     "action": "stamps the ground, columns of blue water erupt upward in front of him"
+    }
+   ]
+  },
+  {
+   "id": "wuziran",
+   "name": "伍紫髯",
+   "title": "號雨神鯉・山川之父胞弟",
+   "faction": "changcheng",
+   "tier": "B",
+   "pixellab": "d0b746e6-602c-4bf1-9d7b-cb67e421d8e3",
+   "look": "一仙風道骨老人，背地裡壞事做盡（名號暗示紫色鬍鬚）。",
+   "attack": "拂塵掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "號雨",
+     "fx": "rain",
+     "color": "#b080ff",
+     "action": "raises the horsetail whisk to the sky and stirs it, rain of violet qi falls ahead of him",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "神鯉翻江",
+     "fx": "qi",
+     "color": "#8090ff",
+     "action": "twirls in place and flicks the whisk forward, a carp-shaped surge of water qi leaps forward",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "sansetianluo",
+   "name": "三色天羅",
+   "title": "與紅雲、藍霞合稱五色雲彩",
+   "faction": "changcheng",
+   "tier": "C",
+   "pixellab": "5bf10952-3431-420d-98ae-19c5be776587",
+   "look": "三人，師門皆被靈胎所滅，奉師命誅殺靈胎。外觀未找到，此處以一人代表三色。",
+   "attack": "掌擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "伏孽三掌",
+     "fx": "slash",
+     "color": "#ffd040",
+     "action": "strikes forward with three rapid palm thrusts in a row, first glowing red, then yellow, then blue"
+    },
+    {
+     "key": "m2",
+     "name": "三色天羅",
+     "fx": "burst",
+     "color": "#60c0ff",
+     "action": "spins with arms extended, three rings of red, yellow and blue energy spread around him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "wuhu",
+   "name": "時空五虎",
+   "title": "長城殺星：彪、虖、虓、虣、虒",
+   "faction": "changcheng",
+   "tier": "C",
+   "pixellab": "3b11ec0a-9748-450d-963e-a065b1ba7231",
+   "look": "外觀未找到，依名號設計為虎形殺手。",
+   "attack": "虎爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "五虎撲殺",
+     "fx": "slash",
+     "color": "#ff9020",
+     "action": "crouches low then pounces forward raking with both tiger claws in an X slash",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "虎嘯",
+     "fx": "burst",
+     "color": "#ffb040",
+     "action": "throws head back and roars, shockwave bursts out",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "guantianying",
+   "name": "貫天影",
+   "title": "日下無敵・影子帝國皇帝",
+   "faction": "zuiren",
+   "tier": "B",
+   "pixellab": "699429a6-b21f-4055-a67a-a88b9fc91243",
+   "look": "一張慈祥的老臉；六大罪人之一，重視親情。",
+   "attack": "影掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "幻影三光指",
+     "fx": "qi",
+     "color": "#c0a0ff",
+     "action": "raises one hand and jabs three fingers forward one after another, each fingertip firing a beam of light"
+    },
+    {
+     "key": "m2",
+     "name": "影子帝國",
+     "fx": "aura",
+     "color": "#5030a0",
+     "action": "spreads arms, his shadow rises up behind him as a huge dark silhouette, then sinks back",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "wuchijun",
+   "name": "武尺軍",
+   "title": "萬丈戰神",
+   "faction": "zuiren",
+   "tier": "A",
+   "pixellab": "3cf4c3ad-947e-4ce4-abd9-c9f61d58f6af",
+   "look": "身披四旗的戰神，一臉正氣；溫和重義。",
+   "attack": "戰拳",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "水極秘式",
+     "fx": "qi",
+     "color": "#40a0ff",
+     "action": "thrusts palms forward releasing a surging wave of water qi"
+    },
+    {
+     "key": "m2",
+     "name": "火極秘式",
+     "fx": "burst",
+     "color": "#ff5020",
+     "action": "stamps and erupts in a pillar of fire around himself"
+    },
+    {
+     "key": "m3",
+     "name": "風雷四極秘式",
+     "fx": "rain",
+     "color": "#ffe060",
+     "action": "the four banners on his back flare, he raises both fists skyward and brings down lightning and wind ahead of him"
+    }
+   ]
+  },
+  {
+   "id": "busichong",
+   "name": "不死蟲",
+   "title": "渾沌蛆魅",
+   "faction": "zuiren",
+   "tier": "B",
+   "pixellab": "ccadc7dc-2bb7-4eba-b574-496e8d6fbd75",
+   "look": "騎乘巨蟲的異人（像素版改為站姿、甲殼披掛）；陰險投機。",
+   "attack": "蟲爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "飛蟲吐絲",
+     "fx": "qi",
+     "color": "#a0d060",
+     "action": "flicks both sleeves forward, a swarm of small bugs and sticky silk threads shoot ahead"
+    },
+    {
+     "key": "m2",
+     "name": "蛆魅不死",
+     "fx": "aura",
+     "color": "#708040",
+     "action": "crumples down as if dying, then twitches and rises back up unharmed with a sickly green glow",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yueyinfeng",
+   "name": "月吟風",
+   "title": "恨世寒鈴",
+   "faction": "zuiren",
+   "tier": "B",
+   "pixellab": "c33f2c8e-21db-4548-b36c-acdae1f25655",
+   "look": "整體造型秀氣，背影像女子；外冷內熱。",
+   "attack": "絲擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "百絲刺身",
+     "fx": "slash",
+     "color": "#d0e8ff",
+     "action": "sweeps his hands apart and flicks them forward, hundreds of fine glinting silk threads lash ahead"
+    },
+    {
+     "key": "m2",
+     "name": "寒鈴",
+     "fx": "burst",
+     "color": "#a0c8ff",
+     "action": "rings the small bell at his waist, freezing ripples spread out",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yuzhongxiao",
+   "name": "玉中笑",
+   "title": "十彩皇衣",
+   "faction": "zuiren",
+   "tier": "B",
+   "pixellab": "388b2aa9-3085-49ae-9ac8-8239fdcae5a3",
+   "look": "身著華衣；衝動。",
+   "attack": "袖擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "秀身鱗片",
+     "fx": "throw",
+     "color": "#ffd0ff",
+     "action": "whirls around, shimmering scale sequins fly off his robe and shoot forward like darts"
+    },
+    {
+     "key": "m2",
+     "name": "十彩皇衣",
+     "fx": "aura",
+     "color": "#ff80c0",
+     "action": "throws arms wide laughing, his robe blazes with ten rainbow colours",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "m2": "m2x"
+   }
+  },
+  {
+   "id": "bazhuazhang",
+   "name": "八爪鱆",
+   "title": "水界玉皇",
+   "faction": "zuiren",
+   "tier": "B",
+   "pixellab": "7bf06d60-6f17-488b-9404-5f8e2f0fd14a",
+   "look": "八爪觸手的海族；情感內斂。",
+   "attack": "觸手鞭",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "黑澤神功",
+     "fx": "qi",
+     "color": "#302050",
+     "action": "sprays a cloud of black ink forward from cupped hands"
+    },
+    {
+     "key": "m2",
+     "name": "八爪全開",
+     "fx": "burst",
+     "color": "#c04080",
+     "action": "all tentacles spread out wide and lash forward at once"
+    }
+   ]
+  },
+  {
+   "id": "qianshaoyi",
+   "name": "千少一九九九",
+   "title": "靈胎・臥花奇人",
+   "faction": "houqi",
+   "tier": "A",
+   "pixellab": "e22d4a7a-49e9-4739-98b1-67a59eb07f1f",
+   "look": "身臥玫瑰花床、口吸花煙，雙眼微閉，型態慵懶；毒發時面容急速老化。（像素版改為站姿，手持花煙）",
+   "attack": "煙桿點",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "花煙",
+     "fx": "qi",
+     "color": "#ff90b0",
+     "action": "takes a slow puff from the long pipe and lazily blows a stream of pink flower smoke forward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "白髮隨飄殺",
+     "fx": "slash",
+     "color": "#ffffff",
+     "action": "his long hair whips around wildly as he spins, lashing strands slice forward"
+    },
+    {
+     "key": "m3",
+     "name": "玫瑰花雨",
+     "fx": "rain",
+     "color": "#ff4080",
+     "action": "waves one sleeve languidly, a rain of rose petals falls in front of him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "sancaigong",
+   "name": "三裁公",
+   "title": "昊雄星主・天外星聯之主",
+   "faction": "houqi",
+   "tier": "A",
+   "pixellab": "90ce4358-0960-4b94-b807-8f346cb5fd2f",
+   "look": "尖瘦的臉型、青臉、龍睛鳳目、白紅相間的頭髮、繁複的頭飾、重重墊肩的華麗衣飾，聲音低沉；戰印第 9 集起戴白面具登場。",
+   "attack": "星指",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "天裁",
+     "fx": "qi",
+     "color": "#ff90c0",
+     "action": "raises one hand, a pink glowing duplicate figure flashes in front and fires a beam"
+    },
+    {
+     "key": "m2",
+     "name": "地裁",
+     "fx": "qi",
+     "color": "#60e090",
+     "action": "lowers one hand, a green glowing duplicate figure flashes and fires a ground wave"
+    },
+    {
+     "key": "m3",
+     "name": "星聯測算",
+     "fx": "aura",
+     "color": "#80c0ff",
+     "action": "closes eyes, constellation lights orbit around his head, then he points forward",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "qiubayue",
+   "name": "秋八月",
+   "title": "應天風・後期最重要的智者",
+   "faction": "houqi",
+   "tier": "B",
+   "pixellab": "8ac38153-f6d1-430a-9248-7a7e59a2a89e",
+   "look": "鳳眼（瞇瞇眼）、高髮線、下壓的眉毛，與以往戲偶風格差異很大；袍色多變（黃、藍、黑、白、紫…），此為黑袍版。",
+   "attack": "扇擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "應天風",
+     "fx": "qi",
+     "color": "#c0e0ff",
+     "action": "flicks the feather fan forward sharply, a cutting gust of wind shoots ahead",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "八月秋霜",
+     "fx": "rain",
+     "color": "#e0f0ff",
+     "action": "sweeps the fan in a slow wide arc, frost and falling leaves swirl down ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "shendie",
+   "name": "神蝶",
+   "title": "偉大的神蝶",
+   "faction": "houqi",
+   "tier": "B",
+   "pixellab": "bda75351-b0bb-4f66-8abd-8ed16fa080ec",
+   "look": "初登場只露一雙帝王金靴，具帝王之相；說話全部倒著講。",
+   "attack": "蝶掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "神蝶展翅",
+     "fx": "burst",
+     "color": "#ffd040",
+     "action": "spreads the great butterfly-wing cape fully open, golden light bursts outward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "蝶舞",
+     "fx": "rain",
+     "color": "#e0a0ff",
+     "action": "spins gracefully, glowing butterflies scatter and dive ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "zaotianbi",
+   "name": "造天筆",
+   "title": "一揮長虹・十三儒俠之首「夜讀五車書」",
+   "faction": "zhengdao",
+   "tier": "A",
+   "pixellab": "4e3226d8-d8c1-43e5-9483-e607b6fb2568",
+   "look": "初期衣著儉樸，後期以藍白色系為主，手持七孔鳳凰筆；招牌姿態「低頭哀嘆」。（官方站存檔）",
+   "attack": "筆鋒點",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "七孔鳳凰筆",
+     "fx": "qi",
+     "color": "#ffb040",
+     "action": "flourishes the large brush in a circle and stabs it forward, a phoenix-shaped stroke of golden ink qi flies ahead"
+    },
+    {
+     "key": "m2",
+     "name": "滿天神字",
+     "fx": "rain",
+     "color": "#ffe090",
+     "action": "writes rapidly in the air with the brush, glowing calligraphy characters scatter and rain down ahead"
+    },
+    {
+     "key": "m3",
+     "name": "孔子眼",
+     "fx": "burst",
+     "color": "#fff0c0",
+     "action": "closes his eyes, touches the brush to his brow, then opens his eyes wide releasing a flash of holy light"
+    }
+   ]
+  },
+  {
+   "id": "zhenfo",
+   "name": "真佛",
+   "title": "天宇精神領袖・善惡同體",
+   "faction": "zhengdao",
+   "tier": "A",
+   "pixellab": "aa63651a-3867-48c6-979b-9b995473d81f",
+   "look": "一頭三千白髮，刺面、栓手、釘足、鍊背，身周飄盪苦行練就的四德聖珠；身披萬佛聖衣（衣上大大的佛字），手持五葉蓮花杖。",
+   "attack": "蓮花杖擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四德聖珠",
+     "fx": "qi",
+     "color": "#ffe070",
+     "action": "the four floating pearls orbit faster around him and he sends them flying forward one by one",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "五葉蓮花",
+     "fx": "burst",
+     "color": "#ffd0e0",
+     "action": "plants the lotus staff, a giant glowing five-petal lotus blooms beneath him and radiates light",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "萬佛聖衣",
+     "fx": "aura",
+     "color": "#fff0a0",
+     "action": "raises both palms, golden Buddha light blazes from his robe and many faint Buddha silhouettes appear behind him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "wudaosheng",
+   "name": "風翼悟刀生",
+   "title": "一生一愛一字刀・刀劍金三角",
+   "faction": "zhengdao",
+   "tier": "B",
+   "pixellab": "b716172c-2b67-4d98-97ea-641b2ec52c4b",
+   "look": "一身自在藍衣；原為一字刀，詐敗後易容為悟刀生。口頭禪「悟嘛」。",
+   "attack": "風翼刀法",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "千影一字刀",
+     "fx": "slash",
+     "color": "#c0e0ff",
+     "action": "dashes forward with blinding speed leaving many afterimages, a single horizontal saber slash flashes across"
+    },
+    {
+     "key": "m2",
+     "name": "刀流大逆轉",
+     "fx": "slash",
+     "color": "#ffd040",
+     "action": "swings the saber three times in a rising spiral, the slashes glowing yellow, then blue, then red"
+    },
+    {
+     "key": "m3",
+     "name": "金弓刀法",
+     "fx": "qi",
+     "color": "#ffc060",
+     "action": "draws the saber back like drawing a bow and releases a golden crescent of blade qi forward"
+    }
+   ]
+  },
+  {
+   "id": "qiaobirenlang",
+   "name": "峭壁人狼",
+   "title": "淚狼脊椎刀・悟刀生之徒",
+   "faction": "zhengdao",
+   "tier": "B",
+   "pixellab": "5cda9182-8d57-46b5-aad3-cfdf78b6442c",
+   "look": "與狼群一起長大的少年，身邊有大白狼「戰雲」（像素版以白狼皮披肩代表）。",
+   "attack": "叉刀突刺",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "狼嚎叉刀",
+     "fx": "slash",
+     "color": "#e0e0ff",
+     "action": "throws head back howling, then lunges forward driving the forked spear-blade in a fierce thrust"
+    },
+    {
+     "key": "m2",
+     "name": "刀流大逆轉",
+     "fx": "slash",
+     "color": "#ffd040",
+     "action": "swings the fork-blade in a rising spiral three times, glowing yellow, blue, red"
+    },
+    {
+     "key": "m3",
+     "name": "戰雲狼撲",
+     "fx": "qi",
+     "color": "#ffffff",
+     "action": "drops to all fours and pounces forward like a wolf, a white wolf spirit leaping ahead of him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yihaohan",
+   "name": "一好漢",
+   "title": "拜過百師的神祕少年・十三墳墓看守人",
+   "faction": "zhengdao",
+   "tier": "A",
+   "pixellab": "a96d4ec1-c85e-42a9-bd30-a03d00afc022",
+   "look": "一襲橙色帶金的金縷衣，瀏海梳得很漂亮，口中叼著竹葉；不用兵器。（官方站存檔）",
+   "attack": "拳腳",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星墜星",
+     "fx": "qi",
+     "color": "#ffa030",
+     "action": "leaps up high, gathers a blazing orange orb of qi between his hands and hurls it down forward like a falling star"
+    },
+    {
+     "key": "m2",
+     "name": "百師拳",
+     "fx": "slash",
+     "color": "#ffd080",
+     "action": "unleashes a rapid flurry of different punches and kicks from many styles",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yihaohan2",
+   "name": "一好漢２",
+   "title": "帥氣澄金版・十三墳墓看守人",
+   "faction": "zhengdao",
+   "tier": "A",
+   "pixellab": "5994f6b8-1c8f-419a-952c-fc648ce39d0b",
+   "look": "以極為醒目的澄金色（亮金黃色）為主色調，剪裁俐落、帶江湖俠客的華麗感；嘴裡經常叼著一片草葉，喜歡耍嘴皮、說話不正經；帥氣卻帶點痞氣的少年，看似玩世不恭，實則重情重義、心思縝密。（使用者提供的描述）",
+   "attack": "拳腳",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星墜星",
+     "fx": "qi",
+     "color": "#ffa030",
+     "action": "leaps up high, gathers a blazing golden orb of qi between his hands and hurls it down forward like a falling star"
+    },
+    {
+     "key": "m2",
+     "name": "百師拳",
+     "fx": "slash",
+     "color": "#ffd080",
+     "action": "unleashes a rapid stylish flurry of punches and kicks from many different styles, ending with a spinning kick",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "叼草笑",
+     "fx": "aura",
+     "color": "#ffe060",
+     "action": "flicks the grass blade in his mouth with a cocky grin, golden qi flares around him as he takes a ready stance",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "attack": "attack2"
+   }
+  },
+  {
+   "id": "zangshenmi",
+   "name": "藏神秘",
+   "title": "甘草人物・全系列常客",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "fc9df71e-1617-442a-9254-47443cc96b9c",
+   "look": "外觀未找到（有「美白版」偶頭），依丑角定位設計。",
+   "attack": "拍頭",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "藏頭露尾",
+     "fx": "aura",
+     "color": "#c0a060",
+     "action": "ducks and vanishes in a puff of smoke, then pops back up grinning",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "神秘葫蘆",
+     "fx": "throw",
+     "color": "#d0b060",
+     "action": "takes a swig from the gourd and sprays a mist forward, laughing",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yitiaolong",
+   "name": "一條龍",
+   "title": "大小通吃・玉龍・九龍之首",
+   "faction": "longzu",
+   "tier": "A",
+   "pixellab": "9e0efa56-8f72-4d14-9cef-97dfda338dda",
+   "look": "一身白衣瀟灑青年，手執光芒豪氣的貫日龍刃。",
+   "attack": "龍刃斬",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "貫日龍刃",
+     "fx": "slash",
+     "color": "#fff0a0",
+     "action": "raises the shining blade to the sky gathering sunlight, then brings it down in a blazing vertical slash",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "魚龍百變",
+     "fx": "aura",
+     "color": "#80e0ff",
+     "action": "spins, a translucent dragon coils around his body and roars, then dissolves"
+    },
+    {
+     "key": "m3",
+     "name": "九龍天竅",
+     "fx": "qi",
+     "color": "#ffe0a0",
+     "action": "thrusts the blade forward releasing a golden dragon of qi",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "dongfangguxing",
+   "name": "東方孤行",
+   "title": "靜海龍・解孤明",
+   "faction": "longzu",
+   "tier": "A",
+   "pixellab": "7064c462-6b1b-47c4-a4a5-3805bcae9bb8",
+   "look": "紅黑相間的衣著（官方站存檔）；一條枯瘦的人影，修長利劍，冷酷臉上不見絲毫笑容；在漫天金紙與火光中登場。",
+   "attack": "利劍",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "冷蛇飛鳳",
+     "fx": "slash",
+     "color": "#ff4040",
+     "action": "sword darts forward in a snaking line then flicks up in a phoenix-like rising slash"
+    },
+    {
+     "key": "m2",
+     "name": "雙十旋龍斬",
+     "fx": "slash",
+     "color": "#80c0ff",
+     "action": "spins rapidly twice with the sword extended, a whirling dragon of blade light around him"
+    },
+    {
+     "key": "m3",
+     "name": "金紙火光",
+     "fx": "burst",
+     "color": "#ffb040",
+     "action": "stands still as golden paper money and sparks of fire swirl around him, then cuts once",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "haipailangzi",
+   "name": "海派浪子",
+   "title": "暴龍・冷笑天・董爺",
+   "faction": "longzu",
+   "tier": "A",
+   "pixellab": "94fd3438-638e-45e5-83ec-32ecccecd71e",
+   "look": "頭戴小紅帽，頸披白圍巾，標準黑社會大哥的裝扮；兵器是圍巾與招牌大旗「笑盡天下」，出場必帶四個小弟。（官方站存檔）",
+   "attack": "大旗掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020",
+     "action": "swings the banner in a wide arc and a roaring torrent of fire bursts forward"
+    },
+    {
+     "key": "m2",
+     "name": "笑盡天下",
+     "fx": "burst",
+     "color": "#ffd040",
+     "action": "plants the big banner, throws his head back laughing, a golden shockwave spreads",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "圍巾纏",
+     "fx": "slash",
+     "color": "#ffffff",
+     "action": "whips the white scarf from his neck and lashes it forward like a whip",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "haipailangzi2",
+   "name": "海派浪子２",
+   "title": "董爺・冷笑天・墨鏡西裝版",
+   "faction": "longzu",
+   "tier": "B",
+   "pixellab": "0bc85f8d-08ed-4926-98b6-d601c680c55a",
+   "look": "中西混搭的摩登黑幫老大造型：天宇首位戴墨鏡的角色，黑色墨鏡配禮帽／紳士帽；白色西裝或披風大衣，後期也有紫白色系的華麗武俠混搭服；偶頭線條剛毅帥氣，摘下墨鏡時眼神冷峻；大步跨行，身旁跟著墨鏡小弟拉旗幟。（使用者提供的描述）",
+   "attack": "大旗掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020",
+     "action": "swings the banner flag in a wide arc and a roaring torrent of fire bursts forward"
+    },
+    {
+     "key": "m2",
+     "name": "摘墨鏡",
+     "fx": "burst",
+     "color": "#ffffff",
+     "action": "slowly lowers the sunglasses with one finger, stares coldly, and a sharp shockwave bursts out from his glare",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "董爺排場",
+     "fx": "aura",
+     "color": "#c080ff",
+     "action": "struts forward with a big swaggering stride, flicks the long white coat open like a cape, and strikes a domineering boss pose",
+     "src": "自擬"
+    },
+    {
+     "key": "m4",
+     "name": "笑盡天下",
+     "fx": "rain",
+     "color": "#ffd040",
+     "action": "plants the banner, throws his head back laughing, and golden qi rains down ahead of him",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "attack": "attack2",
+    "guard": "guard2"
+   }
+  },
+  {
+   "id": "haipailangzi3",
+   "name": "海派浪子３",
+   "title": "董爺・冷笑天・年輕帥氣版",
+   "faction": "longzu",
+   "tier": "B",
+   "pixellab": "0897cf85-1143-445e-a3fd-eb77409efe0c",
+   "look": "中西混搭的摩登黑幫老大造型：天宇首位戴墨鏡的角色，黑色墨鏡配禮帽／紳士帽；白色西裝或披風大衣，後期也有紫白色系的華麗武俠混搭服；偶頭線條剛毅帥氣，摘下墨鏡時眼神冷峻；大步跨行，身旁跟著墨鏡小弟拉旗幟。此版依海派浪子２重新設計，更年輕、更帥氣。（使用者提供的描述）",
+   "attack": "大旗掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020",
+     "action": "swings the banner flag in a wide arc and a roaring torrent of fire bursts forward"
+    },
+    {
+     "key": "m2",
+     "name": "摘墨鏡",
+     "fx": "burst",
+     "color": "#ffffff",
+     "action": "slowly lowers the sunglasses with one finger, stares coldly, and a sharp shockwave bursts out from his glare",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "董爺排場",
+     "fx": "aura",
+     "color": "#c080ff",
+     "action": "struts forward with a light confident stride, flicks the long white coat open like a cape, tips his fedora and strikes a cool pose",
+     "src": "自擬"
+    },
+    {
+     "key": "m4",
+     "name": "笑盡天下",
+     "fx": "rain",
+     "color": "#ffd040",
+     "action": "plants the banner, throws his head back laughing, and golden qi rains down ahead of him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "shangguancanxin",
+   "name": "上官殘心",
+   "title": "怒雨飛龍・兩卷書之子",
+   "faction": "longzu",
+   "tier": "B",
+   "pixellab": "7a46fece-b3d6-49c0-a056-c05ecd7d1643",
+   "look": "獨臂（幼年被天皇練穿山指誤傷）；戲迷稱「雨男」。",
+   "attack": "單手劍",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "怒雨飛龍",
+     "fx": "rain",
+     "color": "#80b0ff",
+     "action": "raises his single sword arm to the sky, rain-blades of qi pour down ahead of him",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "殘心一劍",
+     "fx": "slash",
+     "color": "#c0d8ff",
+     "action": "steps in and delivers one swift single-handed diagonal sword cut",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "buxiangseng",
+   "name": "不像僧",
+   "title": "圓龍・慈悲狂人",
+   "faction": "longzu",
+   "tier": "A",
+   "pixellab": "9019e543-c6f1-4fba-8281-37cc50ac5a31",
+   "look": "慈眉善目的年輕和尚，背圓月雙環。",
+   "attack": "雙環擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "圓月雙環",
+     "fx": "throw",
+     "color": "#ffe080",
+     "action": "throws both golden crescent rings forward spinning, then catches them as they return",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "慈悲狂",
+     "fx": "burst",
+     "color": "#ffd0a0",
+     "action": "folds palms in prayer then explodes into a spinning frenzy with the rings",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "alanduo",
+   "name": "阿蘭多",
+   "title": "憨龍",
+   "faction": "longzu",
+   "tier": "A",
+   "pixellab": "1d914922-23aa-4773-a6f4-852d6bed05c5",
+   "look": "憨厚自信的大個子少年，背一支紫電鎚。",
+   "attack": "鎚擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "紫電鎚",
+     "fx": "burst",
+     "color": "#b060ff",
+     "action": "raises the huge hammer overhead and slams it into the ground, purple lightning bursts out",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "憨龍衝",
+     "fx": "qi",
+     "color": "#d080ff",
+     "action": "charges forward shoulder first with the hammer, crackling with purple electricity",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "heianmingzun",
+   "name": "黑暗冥尊",
+   "title": "陰界之首・三尊之一",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "d07f5d6f-d39c-4a6e-9cbf-728f781ee763",
+   "look": "身體沒有殘缺（七大先天數人肢體有損）；兵器乾坤弓（新天宇版）。其餘外觀依身分設計。",
+   "attack": "冥掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "殘體七絕",
+     "fx": "slash",
+     "color": "#c03040",
+     "action": "unleashes seven rapid brutal strikes in a row with dark red energy trailing each blow"
+    },
+    {
+     "key": "m2",
+     "name": "乾坤弓",
+     "fx": "qi",
+     "color": "#ff4060",
+     "action": "draws the dark longbow and looses a glowing crimson arrow of underworld energy",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "冥界降臨",
+     "fx": "aura",
+     "color": "#601020",
+     "action": "raises both arms, dark crimson flames rise from the ground around him",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "m3": "m3x"
+   }
+  },
+  {
+   "id": "zhiwangren",
+   "name": "織網人",
+   "title": "陰界七大先天・八卦羅帳",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "64c6b4ce-6a32-49b7-9853-b42bf7b9843b",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "蛛爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "破殼取肉",
+     "fx": "slash",
+     "color": "#d0c0ff",
+     "action": "lunges with clawed spidery fingers, ripping and tearing forward twice"
+    },
+    {
+     "key": "m2",
+     "name": "八卦羅帳",
+     "fx": "burst",
+     "color": "#ffffff",
+     "action": "spreads his arms, a huge web of white silk unfurls around him",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "m2": "m2x"
+   }
+  },
+  {
+   "id": "lianwuxing",
+   "name": "臉無形",
+   "title": "陰界七大先天・本名南宮秋（兩卷書的臥底）",
+   "faction": "yinjie",
+   "tier": "B",
+   "pixellab": "da65add8-f589-4720-9e22-dc1cab0ebaf4",
+   "look": "天生不全的臉孔（PTT 論皇心得）。",
+   "attack": "暗掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "無形掌",
+     "fx": "qi",
+     "color": "#a0a0c0",
+     "action": "vanishes for a moment then reappears thrusting a near-invisible palm strike forward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "易容",
+     "fx": "aura",
+     "color": "#e0e0f0",
+     "action": "covers his face with his sleeve, his outline shimmers and changes, then he lowers the sleeve",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "duzhoutoulu",
+   "name": "毒咒頭顱",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "33dc0da3-755d-4ace-9438-1426b432e07c",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "頭槌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "毒咒",
+     "fx": "qi",
+     "color": "#60ff60",
+     "action": "chants, glowing green curse runes swirl off his head and shoot forward as poison",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "頭顱飛擊",
+     "fx": "throw",
+     "color": "#80c040",
+     "action": "rears back and rams his oversized head forward with a burst of green mist",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yinyangbian",
+   "name": "陰陽邊",
+   "title": "陰界七大先天（勾魂子）",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "3dbf4e23-5c29-4eed-96bb-5645c2fac502",
+   "look": "外觀未找到，依名號設計為黑白半邊。",
+   "attack": "勾魂鉤",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "勾魂",
+     "fx": "throw",
+     "color": "#e0e0e0",
+     "action": "swings the hooked chain around overhead and flings it forward, then yanks it back",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "陰陽轉",
+     "fx": "burst",
+     "color": "#808080",
+     "action": "spins rapidly, black and white energy spiral around him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "zhibuquan",
+   "name": "肢不全",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "a016cd8c-9083-40c5-8509-1fbd4be1573a",
+   "look": "外觀未找到，依名號設計為殘肢武者。",
+   "attack": "鐵爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "殘肢爪",
+     "fx": "slash",
+     "color": "#c08060",
+     "action": "slashes forward with the iron claw hand twice",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "殘體",
+     "fx": "aura",
+     "color": "#a04030",
+     "action": "grits teeth, his body jerks and dark red energy surges from his wounds",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "shamo",
+   "name": "沙魔",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "ebfe8848-f598-41b9-9e72-dd8302ce164a",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "沙掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "穿沙破魂",
+     "fx": "qi",
+     "color": "#e0c080",
+     "action": "sinks down into the ground dissolving into sand, then bursts up forward with a strike"
+    },
+    {
+     "key": "m2",
+     "name": "沙暴",
+     "fx": "burst",
+     "color": "#c0a060",
+     "action": "whirls in place, a swirling sandstorm spreads outward",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "youfuyeying",
+   "name": "幽浮夜影",
+   "title": "陰界主持",
+   "faction": "yinjie",
+   "tier": "B",
+   "pixellab": "2e48fb3b-914b-476f-8a17-26be025521ee",
+   "look": "初登場為「光型」；冥尊被禁期間守護陰界，深愛地獄花。",
+   "attack": "影擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "幽浮光影",
+     "fx": "qi",
+     "color": "#a0d0ff",
+     "action": "turns into a streak of pale light and flies forward, then reforms",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "夜影",
+     "fx": "aura",
+     "color": "#304080",
+     "action": "fades into shadows, then reappears with a pale glow",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "tubaijie",
+   "name": "屠百節",
+   "title": "魔蛇至尊・毒蛇門之首・三尊之一",
+   "faction": "yinjie",
+   "tier": "B",
+   "pixellab": "31843fc6-89bd-4285-b9db-d8ea593f0540",
+   "look": "被弟弟陷害，失去武功與容貌，被插入玉鯨刺，只能吸食人腦為生；臨死前玉鯨刺解除，恢復原本俊俏外貌。",
+   "attack": "蛇爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "魔蛇吞天",
+     "fx": "qi",
+     "color": "#60c060",
+     "action": "thrusts both hands forward like snake fangs, a green serpent of qi lunges ahead",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "玉鯨刺",
+     "fx": "burst",
+     "color": "#c0ffe0",
+     "action": "clutches the spike in his shoulder in agony, then roars and a shockwave of pain bursts out",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "banjiezhizun",
+   "name": "半截至尊",
+   "title": "十重天之主・黑蟒的養父",
+   "faction": "yinjie",
+   "tier": "B",
+   "pixellab": "e648a710-4722-4dae-bf35-422dddb7ae75",
+   "look": "早年被龍之尊斷去雙足（一說斬去半身，以蛇行龍椅代步）。",
+   "attack": "蛇椅撞",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "十重天",
+     "fx": "burst",
+     "color": "#a040c0",
+     "action": "raises his arms on the serpent throne, ten rings of purple energy expand around him",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "蛇行",
+     "fx": "qi",
+     "color": "#8040a0",
+     "action": "the serpent throne lunges forward like a striking snake carrying him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "wufangjun",
+   "name": "五方君",
+   "title": "精刀通劍・巨劍闕之主・第二代銀面劍帝",
+   "faction": "yinjie",
+   "tier": "A",
+   "pixellab": "afe6b637-388a-4d03-b9f5-431ba2b36f3b",
+   "look": "為破千影一字刀毀去雙眼，裝上「碧眼真珠」；出場有影罩；後成為第二代銀面劍帝。",
+   "attack": "刀劍雙擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "魔劍貫中三式",
+     "fx": "slash",
+     "color": "#a060ff",
+     "action": "thrusts the sword forward three times in a straight line, each thrust stronger"
+    },
+    {
+     "key": "m2",
+     "name": "旋氣四刀流",
+     "fx": "burst",
+     "color": "#c0c0ff",
+     "action": "spins with saber and sword extended, four whirling arcs of blade qi around him"
+    },
+    {
+     "key": "m3",
+     "name": "碧眼真珠",
+     "fx": "aura",
+     "color": "#40ff90",
+     "action": "his emerald jewel eyes flash brightly, he looks ahead and a green light scans forward",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "attack": "attackx"
+   }
+  },
+  {
+   "id": "banyemingdao",
+   "name": "半夜名刀",
+   "title": "刀劍金三角・黑夜中的快刀",
+   "faction": "yinjie",
+   "tier": "C",
+   "pixellab": "f1cf6d07-8b70-4ca3-af66-79f666959d45",
+   "look": "外觀未找到，依「黑夜快刀」設計。",
+   "attack": "快刀",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星半月斬",
+     "fx": "slash",
+     "color": "#c0d0ff",
+     "action": "draws and slashes in a lightning-fast crescent arc"
+    },
+    {
+     "key": "m2",
+     "name": "扣斬刀手",
+     "fx": "slash",
+     "color": "#8090c0",
+     "action": "dashes forward and makes two rapid crossing saber cuts"
+    }
+   ]
+  },
+  {
+   "id": "qiandaohan",
+   "name": "千道寒",
+   "title": "道聖・三聖之一",
+   "faction": "sansheng",
+   "tier": "B",
+   "pixellab": "75eff6e7-bb7e-4e12-9f24-2d43bc370eb3",
+   "look": "臉有蝴蝶刺青；護身寶物六識拂塵；最後失明、截手、斷足。",
+   "attack": "拂塵",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四象歸一",
+     "fx": "burst",
+     "color": "#80ffd0",
+     "action": "traces a circle with the whisk, four symbols of light gather into one blinding sphere that bursts"
+    },
+    {
+     "key": "m2",
+     "name": "六識拂塵",
+     "fx": "slash",
+     "color": "#e0f0ff",
+     "action": "whips the horsetail whisk in a fast sweeping figure-eight",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "jinhuilian",
+   "name": "金慧蓮",
+   "title": "佛聖・三聖之一・兩卷書之徒",
+   "faction": "sansheng",
+   "tier": "C",
+   "pixellab": "ab15d4a8-857b-4a1d-9965-19bfffaf9cd5",
+   "look": "外觀未找到，依佛聖身分設計。",
+   "attack": "佛掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "如來開光",
+     "fx": "burst",
+     "color": "#ffe080",
+     "action": "places palms together, golden light blooms outward from behind him"
+    },
+    {
+     "key": "m2",
+     "name": "釋迦金卍",
+     "fx": "qi",
+     "color": "#ffd040",
+     "action": "pushes one palm forward, a spinning golden swastika symbol flies ahead"
+    },
+    {
+     "key": "m3",
+     "name": "佛光普照",
+     "fx": "rain",
+     "color": "#fff0b0",
+     "action": "raises one hand to the sky, beams of golden light rain down ahead"
+    }
+   ],
+   "animmap": {
+    "attack": "attackx"
+   }
+  },
+  {
+   "id": "wenguantian",
+   "name": "文冠天",
+   "title": "儒聖・三聖之一・兩卷書之徒",
+   "faction": "sansheng",
+   "tier": "B",
+   "pixellab": "a4885f80-0f2f-4b83-a9ae-66188907326b",
+   "look": "手搖羽扇，文質彬彬。",
+   "attack": "羽扇",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "儒光普照",
+     "fx": "burst",
+     "color": "#c0ffc0",
+     "action": "opens the feather fan wide, soft green-white light radiates out"
+    },
+    {
+     "key": "m2",
+     "name": "儒道傳音",
+     "fx": "qi",
+     "color": "#e0ffe0",
+     "action": "waves the fan forward, rings of sound and light travel ahead"
+    }
+   ]
+  },
+  {
+   "id": "tianhuang",
+   "name": "中嶽天皇",
+   "title": "五皇最強・人稱「不敗」",
+   "faction": "sansheng",
+   "tier": "B",
+   "pixellab": "0257de30-b662-4239-b2fb-4a3d5ab4a5c6",
+   "look": "面貌俊秀，舉止溫文；無姓名，隱士出身（後敗於盲三少而失明）。",
+   "attack": "指勁",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "穿山指",
+     "fx": "qi",
+     "color": "#ffe060",
+     "action": "extends two fingers and jabs forward, a piercing golden beam shoots ahead"
+    },
+    {
+     "key": "m2",
+     "name": "中嶽不敗",
+     "fx": "aura",
+     "color": "#fff0a0",
+     "action": "stands calmly with hands behind back, a golden mountain-shaped aura rises around him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "guhuang",
+   "name": "八世古皇",
+   "title": "東嶽・殷無邪・統領古皇朝・第一代銀面劍帝",
+   "faction": "sansheng",
+   "tier": "A",
+   "pixellab": "bcba0d94-e94b-4189-b4b9-8014b67b900a",
+   "look": "長相奇特、禿眼蓄鬍的中年老頭，行事謹慎；被困時衣衫襤褸。",
+   "attack": "石磨擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "吸元石磨",
+     "fx": "burst",
+     "color": "#c0a060",
+     "action": "holds up the stone disc which spins, pulling energy inward from all sides then releasing it"
+    },
+    {
+     "key": "m2",
+     "name": "破霞秘笈",
+     "fx": "qi",
+     "color": "#ff9060",
+     "action": "pushes both palms forward releasing a red-gold wave"
+    }
+   ]
+  },
+  {
+   "id": "minghuang",
+   "name": "數理命皇",
+   "title": "西嶽・香九齡・上官殘心之師",
+   "faction": "sansheng",
+   "tier": "C",
+   "pixellab": "d40df38d-ff9b-4303-a02b-672fc1876256",
+   "look": "以模糊身影初現；持梵天命盤。其餘依身分設計。",
+   "attack": "命盤擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "梵天命盤",
+     "fx": "burst",
+     "color": "#e0d080",
+     "action": "holds up the bronze astrolabe disc, its rings spin and glowing star charts expand around him"
+    },
+    {
+     "key": "m2",
+     "name": "召皇令",
+     "fx": "qi",
+     "color": "#ffe0a0",
+     "action": "raises a token high and thrusts it forward, a golden command seal flies ahead"
+    }
+   ]
+  },
+  {
+   "id": "linhuang",
+   "name": "鱗皇孤獨毒",
+   "title": "北嶽・毒蛇門創立者",
+   "faction": "sansheng",
+   "tier": "C",
+   "pixellab": "fa1c1c17-f151-4872-9988-e98f3dbb0ece",
+   "look": "外觀未找到；狂放不羈，曾被冰封於千年雪根。",
+   "attack": "鱗爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "鱗皇毒爪",
+     "fx": "slash",
+     "color": "#60d080",
+     "action": "slashes forward with scaled clawed hands leaving green poison trails",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "千年雪根",
+     "fx": "burst",
+     "color": "#c0f0ff",
+     "action": "shakes off frost, an icy blast bursts outward around him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "dihuang",
+   "name": "太陰地皇萬里疆",
+   "title": "南嶽・掌太陰門",
+   "faction": "sansheng",
+   "tier": "C",
+   "pixellab": "9e79ce9c-e788-45f6-bef0-1d393d111b82",
+   "look": "真身外觀未找到（假地皇伏駝：外表猥瑣、頭頂髮髻）。依身分設計。",
+   "attack": "地掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "太陰掌",
+     "fx": "qi",
+     "color": "#a0b0ff",
+     "action": "pushes a palm forward releasing a cold silver crescent of moon qi",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "萬里疆土",
+     "fx": "burst",
+     "color": "#c0a070",
+     "action": "stamps the ground, the earth cracks and a wave of rock bursts outward",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "attack": "attackx"
+   }
+  },
+  {
+   "id": "aisanqian",
+   "name": "愛三千",
+   "title": "男奴・三千總門之主",
+   "faction": "sansheng",
+   "tier": "A",
+   "pixellab": "7d692c45-f94a-499a-86e3-334d9620a460",
+   "look": "陰陽同體，身為男性卻做女裝打扮，風情萬種，煙視媚行（布袋戲百科）。",
+   "attack": "綾羅掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "綾羅小擺",
+     "fx": "slash",
+     "color": "#ff90d0",
+     "action": "twirls gracefully, long silk ribbons whip outward and lash forward"
+    },
+    {
+     "key": "m2",
+     "name": "無竅之體",
+     "fx": "aura",
+     "color": "#ffc0e0",
+     "action": "stands with a flirtatious smile as glowing pink energy is absorbed harmlessly into his body"
+    }
+   ]
+  },
+  {
+   "id": "yusanqian",
+   "name": "慾三千",
+   "title": "貓姬・愛三千之妹・上官星之母",
+   "faction": "sansheng",
+   "tier": "C",
+   "pixellab": "110fdc97-d02c-4e57-8580-f39c797c11b4",
+   "look": "外觀未找到，依名號「貓姬」設計。",
+   "attack": "貓爪",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "貓爪",
+     "fx": "slash",
+     "color": "#ffd060",
+     "action": "pounces forward with a quick catlike claw swipe twice",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "貓步",
+     "fx": "aura",
+     "color": "#c08040",
+     "action": "slinks sideways in a graceful feline step and reappears behind a swirl of silk",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "xiuwanshi",
+   "name": "修萬世",
+   "title": "造雲麒麟・長生學府之主・藍霞之父",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "28b75ddf-afe8-4d16-9e00-8984394edc7d",
+   "look": "外觀未找到，依身分設計。",
+   "attack": "玉板擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "造雲",
+     "fx": "burst",
+     "color": "#e0f0ff",
+     "action": "raises the jade tablet, white clouds billow outward around him",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "麒麟",
+     "fx": "qi",
+     "color": "#ffe0a0",
+     "action": "thrusts the tablet forward, a golden qilin spirit charges ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "dengjian",
+   "name": "燈劍一盞孤",
+   "title": "衛家大少",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "ef1ac6ed-717e-4a0b-8e0b-04c148ec5923",
+   "look": "外觀未找到；身體虛弱，拜武雙全學劍。",
+   "attack": "劍擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "一盞孤燈",
+     "fx": "qi",
+     "color": "#ffe090",
+     "action": "lifts the sword, a small flame of lantern light gathers on the tip, then he thrusts it forward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "孤劍",
+     "fx": "slash",
+     "color": "#e0e0ff",
+     "action": "coughs, then makes one sudden sharp straight sword cut",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "kehun",
+   "name": "刻魂石雕刀",
+   "title": "衛家二少",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "152c47d2-4aef-4457-99c0-b50a4c320360",
+   "look": "外觀未找到；學刀。",
+   "attack": "刀劈",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "刻魂",
+     "fx": "slash",
+     "color": "#c0b0a0",
+     "action": "chisels the air with rapid precise saber strikes leaving glowing carved marks",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "石雕",
+     "fx": "burst",
+     "color": "#a09080",
+     "action": "brings the heavy saber down, chunks of stone burst from the ground",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "mangsanshao",
+   "name": "盲三少",
+   "title": "衛家三少・盲園之主",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "fbc5a691-a515-4876-a0d5-5fa4ca2e986c",
+   "look": "為練「日月同光」而盲；被戲迷列為天宇美形角色之一。",
+   "attack": "劍擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "日月同光",
+     "fx": "burst",
+     "color": "#fff0a0",
+     "action": "raises the sword, a golden sun and a silver moon glow on either side of him, then flash together"
+    },
+    {
+     "key": "m2",
+     "name": "日月並行",
+     "fx": "slash",
+     "color": "#e0e8ff",
+     "action": "dashes forward with two crossing sword arcs, one gold one silver"
+    }
+   ],
+   "animmap": {
+    "m2": "m2x"
+   }
+  },
+  {
+   "id": "longzhizun",
+   "name": "龍之尊",
+   "title": "龍族之首・三尊之一",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "801127a3-96ba-43a7-97ce-83a1a32d18ae",
+   "look": "外觀未找到；優柔寡斷，先後收留天后與龍妃。",
+   "attack": "龍掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "純陽體",
+     "fx": "aura",
+     "color": "#ffd040",
+     "action": "clenches fists, blazing golden yang energy erupts around his body"
+    },
+    {
+     "key": "m2",
+     "name": "龍尊天威",
+     "fx": "qi",
+     "color": "#ffb030",
+     "action": "pushes both palms forward, a golden dragon head of qi roars ahead",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "attack": "attackx",
+    "m1": "m1x"
+   }
+  },
+  {
+   "id": "miaoping",
+   "name": "絕命天后苗萍",
+   "title": "黑蟒之母・原為五方君愛人",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "7bcbb709-4f20-44aa-84ad-b3c25da7cea2",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "指甲刺",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "絕命",
+     "fx": "slash",
+     "color": "#a040ff",
+     "action": "slashes forward with long nail guards in a deadly violet arc",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "天后令",
+     "fx": "burst",
+     "color": "#8020c0",
+     "action": "raises one hand imperiously, dark violet energy bursts out",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "m1": "m1x"
+   }
+  },
+  {
+   "id": "yujiaorong",
+   "name": "蟠日龍妃玉姣容",
+   "title": "一條龍之母",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "1fe46d6f-ee86-4503-b9fa-df4a7471eb5f",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "袖擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "蟠日",
+     "fx": "burst",
+     "color": "#ffc040",
+     "action": "raises hands, a warm sun disc with a coiling dragon glows above her",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "彩雲",
+     "fx": "aura",
+     "color": "#ffd0a0",
+     "action": "spins gently, colourful clouds swirl around her",
+     "src": "自擬"
+    }
+   ],
+   "animmap": {
+    "m1": "m1x"
+   }
+  },
+  {
+   "id": "chuxiaoyu",
+   "name": "楚小雨",
+   "title": "胭脂龍・九天霓虹・龍鯉鑾之主",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "4205cb47-3317-4e42-9995-6dd37c8e94eb",
+   "look": "外觀未找到；女性，作風強硬，身邊跟著兩名侍從。",
+   "attack": "劍擊",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "九天霓虹",
+     "fx": "slash",
+     "color": "#ff70c0",
+     "action": "leaps and slashes down in an arc that trails a rainbow",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "胭脂雨",
+     "fx": "rain",
+     "color": "#ff90a0",
+     "action": "flicks the sword upward, rouge-red drops of qi rain down ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "xiaotianzhen",
+   "name": "小天真",
+   "title": "破雲虬龍・彎月狐養大",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "b138cff4-d2de-475a-8f1c-dfdadcd643d0",
+   "look": "外觀未找到（少年偶頭）；兵器虎骨彎鐮。",
+   "attack": "鐮掃",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "破雲",
+     "fx": "qi",
+     "color": "#a0e0ff",
+     "action": "swings the bone sickle upward, a crescent of wind tears forward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "虬龍翻",
+     "fx": "slash",
+     "color": "#80c0ff",
+     "action": "cartwheels forward spinning the sickle",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "heimang",
+   "name": "黑蟒",
+   "title": "屘龍・逆必殺・啞兒",
+   "faction": "longzu",
+   "tier": "C",
+   "pixellab": "27f0b518-cb0d-4f6a-9bae-6fa5f2656f45",
+   "look": "外觀未找到；初期是不能說話的啞兒，兵器千載蟒劍。",
+   "attack": "蟒劍",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四時劍譜",
+     "fx": "slash",
+     "color": "#80ff80",
+     "action": "four quick sword cuts glowing in turn green, red, gold and white"
+    },
+    {
+     "key": "m2",
+     "name": "千載蟒劍",
+     "fx": "qi",
+     "color": "#40a060",
+     "action": "thrusts the sword forward, a dark green python of qi lunges ahead"
+    }
+   ]
+  },
+  {
+   "id": "lifanxingzhu",
+   "name": "離凡星主",
+   "title": "天外星系",
+   "faction": "houqi",
+   "tier": "C",
+   "pixellab": "8bbe44b5-1718-4281-a49a-8208a97f51da",
+   "look": "外觀未找到；說國語是最大特色，大智若愚、行事冷血。",
+   "attack": "星掌",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "離凡",
+     "fx": "qi",
+     "color": "#c0c0ff",
+     "action": "grins foolishly then suddenly fires a cold beam of starlight from his palm",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "星落",
+     "fx": "rain",
+     "color": "#e0e0ff",
+     "action": "raises a finger to the sky, small stars fall ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "yinhexing",
+   "name": "銀河行",
+   "title": "遊歷銀河三千年，一生從未動殺",
+   "faction": "houqi",
+   "tier": "C",
+   "pixellab": "936878fb-3ee5-4e1c-a746-84233229b562",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "杖點",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "銀河",
+     "fx": "aura",
+     "color": "#c0d0ff",
+     "action": "raises the staff, a glittering ribbon of the milky way swirls around him",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "不殺",
+     "fx": "burst",
+     "color": "#ffffff",
+     "action": "plants the staff, a calm white light pushes enemies back without harm",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "huazhongren",
+   "name": "花中人",
+   "title": "神蝶的魂體・花之神",
+   "faction": "houqi",
+   "tier": "C",
+   "pixellab": "0152322d-3d73-4df2-91d0-a6f36bab6d63",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "花瓣",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "花之神",
+     "fx": "burst",
+     "color": "#ffa0d0",
+     "action": "spreads arms, a giant blossom opens behind him and petals explode outward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "落英",
+     "fx": "rain",
+     "color": "#ffc0e0",
+     "action": "waves a sleeve, petals rain down sharply ahead",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "moxie",
+   "name": "魔蠍",
+   "title": "異流道主・神仙魔之魔",
+   "faction": "houqi",
+   "tier": "C",
+   "pixellab": "36a98a90-650d-4e85-830b-dc20f67740ed",
+   "look": "外觀未找到，依名號設計。",
+   "attack": "蠍尾鞭",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "蠍尾",
+     "fx": "slash",
+     "color": "#ff3030",
+     "action": "whips the segmented scorpion-tail whip forward in a stinging strike",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "異流道",
+     "fx": "aura",
+     "color": "#800020",
+     "action": "dark red portal energy swirls around him",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "lengaozhen",
+   "name": "冷傲真",
+   "title": "超人氣劍客",
+   "faction": "houqi",
+   "tier": "B",
+   "pixellab": "e749dcca-666f-4714-a02b-a34068937ea1",
+   "look": "身後拖著一台劍車；配劍是軟質「魚尾長劍」；落魄出場。（像素版以背負劍架代替劍車）",
+   "attack": "魚尾長劍",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "劍車抽劍",
+     "fx": "throw",
+     "color": "#e0e0ff",
+     "action": "draws several swords from the rack on his back one after another and hurls them forward",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "魚尾長劍",
+     "fx": "slash",
+     "color": "#a0d0ff",
+     "action": "lashes the flexible soft sword forward like a whip in a wavy arc",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "taiyangjiao",
+   "name": "太陽角",
+   "title": "出拳犀利",
+   "faction": "houqi",
+   "tier": "B",
+   "pixellab": "b582752f-19a3-445c-93b0-61f3f4fb3d1c",
+   "look": "第一尊加裝塑膠彎折手的戲偶；出拳犀利，出場前會先吊單槓暖身。",
+   "attack": "直拳",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "太陽拳",
+     "fx": "qi",
+     "color": "#ff8030",
+     "action": "rapid combination of punches ending in a blazing fiery straight punch",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "角",
+     "fx": "slash",
+     "color": "#ffb040",
+     "action": "spinning uppercut that launches upward",
+     "src": "自擬"
+    }
+   ]
+  }
+ ]
+}

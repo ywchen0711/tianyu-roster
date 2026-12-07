@@ -1,0 +1,4915 @@
+{
+ "cell": 80,
+ "factions": [
+  {
+   "id": "zhengdao",
+   "name": "天宇正道"
+  },
+  {
+   "id": "longzu",
+   "name": "龍族"
+  },
+  {
+   "id": "yinjie",
+   "name": "陰界・毒蛇門・刀劍"
+  },
+  {
+   "id": "sansheng",
+   "name": "三聖五皇"
+  },
+  {
+   "id": "changcheng",
+   "name": "時空長城"
+  },
+  {
+   "id": "zuiren",
+   "name": "六大罪人"
+  },
+  {
+   "id": "houqi",
+   "name": "後期名角"
+  }
+ ],
+ "characters": [
+  {
+   "id": "liangjuanshu",
+   "name": "兩卷書",
+   "title": "紅雲驕子・真佛大弟子",
+   "faction": "zhengdao",
+   "tier": "A",
+   "look": "紅白相間的頭髮，一身紅衣，背上背著天、地兩卷書，手持書卷，有時撐華麗的萬年紅傘。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "紅雲一氣",
+     "fx": "qi",
+     "color": "#ff5040",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "萬道紅雲",
+     "fx": "rain",
+     "color": "#ff3828"
+    },
+    {
+     "key": "m3",
+     "name": "純陽化體",
+     "fx": "aura",
+     "color": "#ffd060"
+    },
+    {
+     "key": "m4",
+     "name": "紅傘開殺",
+     "fx": "slash",
+     "color": "#ff6050"
+    }
+   ],
+   "attack": "書捲擊",
+   "sheet": {
+    "columns": 11,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "m4": {
+      "row": 6,
+      "frames": 9
+     },
+     "guard": {
+      "row": 7,
+      "frames": 7
+     },
+     "hurt": {
+      "row": 8,
+      "frames": 7
+     },
+     "death": {
+      "row": 9,
+      "frames": 11
+     },
+     "victory": {
+      "row": 10,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 0
+  },
+  {
+   "id": "shanchuanzhifu",
+   "name": "山川之父",
+   "title": "黑反天・時空長城真正首腦",
+   "faction": "changcheng",
+   "tier": "A",
+   "look": "面容奇異恐怖，身軀佝僂，悲傷時發出「啊嗚啊嗚」的悲鳴；原本性情敦厚，被父親下藥改變外貌與性格。持滅佛鬼叉。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "滅佛鬼叉",
+     "fx": "throw",
+     "color": "#9a60ff"
+    },
+    {
+     "key": "m2",
+     "name": "黑淵秘錄",
+     "fx": "aura",
+     "color": "#6a30c0"
+    },
+    {
+     "key": "m3",
+     "name": "啊嗚悲鳴",
+     "fx": "burst",
+     "color": "#c080ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "鬼叉突刺",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 1
+  },
+  {
+   "id": "mokong",
+   "name": "魔空",
+   "title": "時空長城城主（山川之父受困期間）",
+   "faction": "changcheng",
+   "tier": "B",
+   "look": "束髮五彩，食浴火鳳凰而成童顏不老之軀；以白骨鳥（七彩鳳凰遺骸）監視。首創大披肩造型的戲偶。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "萬幻魔體",
+     "fx": "aura",
+     "color": "#ff4070"
+    },
+    {
+     "key": "m2",
+     "name": "鳳凰浴火",
+     "fx": "burst",
+     "color": "#ff8030",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "白骨鳥",
+     "fx": "throw",
+     "color": "#e8e0d0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "魔掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 2
+  },
+  {
+   "id": "lanxia",
+   "name": "藍霞卜萬年",
+   "title": "時空長城軍師・甲魚十八智之首",
+   "faction": "changcheng",
+   "tier": "C",
+   "look": "未找到外觀文字（推想：與紅雲相對的藍色系）。戲迷印象：帥、彈指聲。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "送終三步行",
+     "fx": "slash",
+     "color": "#60a0ff"
+    },
+    {
+     "key": "m2",
+     "name": "暴風雪冰枯血",
+     "fx": "rain",
+     "color": "#a0e0ff"
+    },
+    {
+     "key": "m3",
+     "name": "地支噴泉",
+     "fx": "burst",
+     "color": "#3070e0"
+    }
+   ],
+   "attack": "彈指",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 3
+  },
+  {
+   "id": "wuziran",
+   "name": "伍紫髯",
+   "title": "號雨神鯉・山川之父胞弟",
+   "faction": "changcheng",
+   "tier": "B",
+   "look": "一仙風道骨老人，背地裡壞事做盡（名號暗示紫色鬍鬚）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "號雨",
+     "fx": "rain",
+     "color": "#b080ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "神鯉翻江",
+     "fx": "qi",
+     "color": "#8090ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拂塵掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 4
+  },
+  {
+   "id": "sansetianluo",
+   "name": "三色天羅",
+   "title": "與紅雲、藍霞合稱五色雲彩",
+   "faction": "changcheng",
+   "tier": "C",
+   "look": "三人，師門皆被靈胎所滅，奉師命誅殺靈胎。外觀未找到，此處以一人代表三色。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "伏孽三掌",
+     "fx": "slash",
+     "color": "#ffd040"
+    },
+    {
+     "key": "m2",
+     "name": "三色天羅",
+     "fx": "burst",
+     "color": "#60c0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "掌擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 5
+  },
+  {
+   "id": "wuhu",
+   "name": "時空五虎",
+   "title": "長城殺星：彪、虖、虓、虣、虒",
+   "faction": "changcheng",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計為虎形殺手。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "五虎撲殺",
+     "fx": "slash",
+     "color": "#ff9020",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "虎嘯",
+     "fx": "burst",
+     "color": "#ffb040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "虎爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 6
+  },
+  {
+   "id": "guantianying",
+   "name": "貫天影",
+   "title": "日下無敵・影子帝國皇帝",
+   "faction": "zuiren",
+   "tier": "B",
+   "look": "一張慈祥的老臉；六大罪人之一，重視親情。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "幻影三光指",
+     "fx": "qi",
+     "color": "#c0a0ff"
+    },
+    {
+     "key": "m2",
+     "name": "影子帝國",
+     "fx": "aura",
+     "color": "#5030a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "影掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 7
+  },
+  {
+   "id": "wuchijun",
+   "name": "武尺軍",
+   "title": "萬丈戰神",
+   "faction": "zuiren",
+   "tier": "A",
+   "look": "身披四旗的戰神，一臉正氣；溫和重義。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "水極秘式",
+     "fx": "qi",
+     "color": "#40a0ff"
+    },
+    {
+     "key": "m2",
+     "name": "火極秘式",
+     "fx": "burst",
+     "color": "#ff5020"
+    },
+    {
+     "key": "m3",
+     "name": "風雷四極秘式",
+     "fx": "rain",
+     "color": "#ffe060"
+    }
+   ],
+   "attack": "戰拳",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 8
+  },
+  {
+   "id": "busichong",
+   "name": "不死蟲",
+   "title": "渾沌蛆魅",
+   "faction": "zuiren",
+   "tier": "B",
+   "look": "騎乘巨蟲的異人（像素版改為站姿、甲殼披掛）；陰險投機。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "飛蟲吐絲",
+     "fx": "qi",
+     "color": "#a0d060"
+    },
+    {
+     "key": "m2",
+     "name": "蛆魅不死",
+     "fx": "aura",
+     "color": "#708040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蟲爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 9
+  },
+  {
+   "id": "yueyinfeng",
+   "name": "月吟風",
+   "title": "恨世寒鈴",
+   "faction": "zuiren",
+   "tier": "B",
+   "look": "整體造型秀氣，背影像女子；外冷內熱。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "百絲刺身",
+     "fx": "slash",
+     "color": "#d0e8ff"
+    },
+    {
+     "key": "m2",
+     "name": "寒鈴",
+     "fx": "burst",
+     "color": "#a0c8ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "絲擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 10
+  },
+  {
+   "id": "yuzhongxiao",
+   "name": "玉中笑",
+   "title": "十彩皇衣",
+   "faction": "zuiren",
+   "tier": "B",
+   "look": "身著華衣；衝動。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "秀身鱗片",
+     "fx": "throw",
+     "color": "#ffd0ff"
+    },
+    {
+     "key": "m2",
+     "name": "十彩皇衣",
+     "fx": "aura",
+     "color": "#ff80c0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "袖擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 11
+  },
+  {
+   "id": "bazhuazhang",
+   "name": "八爪鱆",
+   "title": "水界玉皇",
+   "faction": "zuiren",
+   "tier": "B",
+   "look": "八爪觸手的海族；情感內斂。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "黑澤神功",
+     "fx": "qi",
+     "color": "#302050"
+    },
+    {
+     "key": "m2",
+     "name": "八爪全開",
+     "fx": "burst",
+     "color": "#c04080"
+    }
+   ],
+   "attack": "觸手鞭",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 12
+  },
+  {
+   "id": "qianshaoyi",
+   "name": "千少一九九九",
+   "title": "靈胎・臥花奇人",
+   "faction": "houqi",
+   "tier": "A",
+   "look": "身臥玫瑰花床、口吸花煙，雙眼微閉，型態慵懶；毒發時面容急速老化。（像素版改為站姿，手持花煙）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "花煙",
+     "fx": "qi",
+     "color": "#ff90b0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "白髮隨飄殺",
+     "fx": "slash",
+     "color": "#ffffff"
+    },
+    {
+     "key": "m3",
+     "name": "玫瑰花雨",
+     "fx": "rain",
+     "color": "#ff4080",
+     "src": "自擬"
+    }
+   ],
+   "attack": "煙桿點",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 13
+  },
+  {
+   "id": "sancaigong",
+   "name": "三裁公",
+   "title": "昊雄星主・天外星聯之主",
+   "faction": "houqi",
+   "tier": "A",
+   "look": "尖瘦的臉型、青臉、龍睛鳳目、白紅相間的頭髮、繁複的頭飾、重重墊肩的華麗衣飾，聲音低沉；戰印第 9 集起戴白面具登場。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "天裁",
+     "fx": "qi",
+     "color": "#ff90c0"
+    },
+    {
+     "key": "m2",
+     "name": "地裁",
+     "fx": "qi",
+     "color": "#60e090"
+    },
+    {
+     "key": "m3",
+     "name": "星聯測算",
+     "fx": "aura",
+     "color": "#80c0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "星指",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 14
+  },
+  {
+   "id": "qiubayue",
+   "name": "秋八月",
+   "title": "應天風・後期最重要的智者",
+   "faction": "houqi",
+   "tier": "B",
+   "look": "鳳眼（瞇瞇眼）、高髮線、下壓的眉毛，與以往戲偶風格差異很大；袍色多變（黃、藍、黑、白、紫…），此為黑袍版。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "應天風",
+     "fx": "qi",
+     "color": "#c0e0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "八月秋霜",
+     "fx": "rain",
+     "color": "#e0f0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "扇擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 15
+  },
+  {
+   "id": "shendie",
+   "name": "神蝶",
+   "title": "偉大的神蝶",
+   "faction": "houqi",
+   "tier": "B",
+   "look": "初登場只露一雙帝王金靴，具帝王之相；說話全部倒著講。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "神蝶展翅",
+     "fx": "burst",
+     "color": "#ffd040",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "蝶舞",
+     "fx": "rain",
+     "color": "#e0a0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蝶掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 16
+  },
+  {
+   "id": "zaotianbi",
+   "name": "造天筆",
+   "title": "一揮長虹・十三儒俠之首「夜讀五車書」",
+   "faction": "zhengdao",
+   "tier": "A",
+   "look": "初期衣著儉樸，後期以藍白色系為主，手持七孔鳳凰筆；招牌姿態「低頭哀嘆」。（官方站存檔）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "七孔鳳凰筆",
+     "fx": "qi",
+     "color": "#ffb040"
+    },
+    {
+     "key": "m2",
+     "name": "滿天神字",
+     "fx": "rain",
+     "color": "#ffe090"
+    },
+    {
+     "key": "m3",
+     "name": "孔子眼",
+     "fx": "burst",
+     "color": "#fff0c0"
+    }
+   ],
+   "attack": "筆鋒點",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 17
+  },
+  {
+   "id": "zhenfo",
+   "name": "真佛",
+   "title": "天宇精神領袖・善惡同體",
+   "faction": "zhengdao",
+   "tier": "A",
+   "look": "一頭三千白髮，刺面、栓手、釘足、鍊背，身周飄盪苦行練就的四德聖珠；身披萬佛聖衣（衣上大大的佛字），手持五葉蓮花杖。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四德聖珠",
+     "fx": "qi",
+     "color": "#ffe070",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "五葉蓮花",
+     "fx": "burst",
+     "color": "#ffd0e0",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "萬佛聖衣",
+     "fx": "aura",
+     "color": "#fff0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蓮花杖擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 18
+  },
+  {
+   "id": "wudaosheng",
+   "name": "風翼悟刀生",
+   "title": "一生一愛一字刀・刀劍金三角",
+   "faction": "zhengdao",
+   "tier": "B",
+   "look": "一身自在藍衣；原為一字刀，詐敗後易容為悟刀生。口頭禪「悟嘛」。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "千影一字刀",
+     "fx": "slash",
+     "color": "#c0e0ff"
+    },
+    {
+     "key": "m2",
+     "name": "刀流大逆轉",
+     "fx": "slash",
+     "color": "#ffd040"
+    },
+    {
+     "key": "m3",
+     "name": "金弓刀法",
+     "fx": "qi",
+     "color": "#ffc060"
+    }
+   ],
+   "attack": "風翼刀法",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 19
+  },
+  {
+   "id": "qiaobirenlang",
+   "name": "峭壁人狼",
+   "title": "淚狼脊椎刀・悟刀生之徒",
+   "faction": "zhengdao",
+   "tier": "B",
+   "look": "與狼群一起長大的少年，身邊有大白狼「戰雲」（像素版以白狼皮披肩代表）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "狼嚎叉刀",
+     "fx": "slash",
+     "color": "#e0e0ff"
+    },
+    {
+     "key": "m2",
+     "name": "刀流大逆轉",
+     "fx": "slash",
+     "color": "#ffd040"
+    },
+    {
+     "key": "m3",
+     "name": "戰雲狼撲",
+     "fx": "qi",
+     "color": "#ffffff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "叉刀突刺",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 20
+  },
+  {
+   "id": "yihaohan",
+   "name": "一好漢",
+   "title": "拜過百師的神祕少年・十三墳墓看守人",
+   "faction": "zhengdao",
+   "tier": "A",
+   "look": "一襲橙色帶金的金縷衣，瀏海梳得很漂亮，口中叼著竹葉；不用兵器。（官方站存檔）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星墜星",
+     "fx": "qi",
+     "color": "#ffa030"
+    },
+    {
+     "key": "m2",
+     "name": "百師拳",
+     "fx": "slash",
+     "color": "#ffd080",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拳腳",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 21
+  },
+  {
+   "id": "yihaohan2",
+   "name": "一好漢２",
+   "title": "帥氣澄金版・十三墳墓看守人",
+   "faction": "zhengdao",
+   "tier": "A",
+   "look": "以極為醒目的澄金色（亮金黃色）為主色調，剪裁俐落、帶江湖俠客的華麗感；嘴裡經常叼著一片草葉，喜歡耍嘴皮、說話不正經；帥氣卻帶點痞氣的少年，看似玩世不恭，實則重情重義、心思縝密。（使用者提供的描述）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星墜星",
+     "fx": "qi",
+     "color": "#ffa030"
+    },
+    {
+     "key": "m2",
+     "name": "百師拳",
+     "fx": "slash",
+     "color": "#ffd080",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "叼草笑",
+     "fx": "aura",
+     "color": "#ffe060",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拳腳",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 22
+  },
+  {
+   "id": "zangshenmi",
+   "name": "藏神秘",
+   "title": "甘草人物・全系列常客",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "外觀未找到（有「美白版」偶頭），依丑角定位設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "藏頭露尾",
+     "fx": "aura",
+     "color": "#c0a060",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "神秘葫蘆",
+     "fx": "throw",
+     "color": "#d0b060",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拍頭",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 23
+  },
+  {
+   "id": "yitiaolong",
+   "name": "一條龍",
+   "title": "大小通吃・玉龍・九龍之首",
+   "faction": "longzu",
+   "tier": "A",
+   "look": "一身白衣瀟灑青年，手執光芒豪氣的貫日龍刃。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "貫日龍刃",
+     "fx": "slash",
+     "color": "#fff0a0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "魚龍百變",
+     "fx": "aura",
+     "color": "#80e0ff"
+    },
+    {
+     "key": "m3",
+     "name": "九龍天竅",
+     "fx": "qi",
+     "color": "#ffe0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "龍刃斬",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 24
+  },
+  {
+   "id": "dongfangguxing",
+   "name": "東方孤行",
+   "title": "靜海龍・解孤明",
+   "faction": "longzu",
+   "tier": "A",
+   "look": "紅黑相間的衣著（官方站存檔）；一條枯瘦的人影，修長利劍，冷酷臉上不見絲毫笑容；在漫天金紙與火光中登場。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "冷蛇飛鳳",
+     "fx": "slash",
+     "color": "#ff4040"
+    },
+    {
+     "key": "m2",
+     "name": "雙十旋龍斬",
+     "fx": "slash",
+     "color": "#80c0ff"
+    },
+    {
+     "key": "m3",
+     "name": "金紙火光",
+     "fx": "burst",
+     "color": "#ffb040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "利劍",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 25
+  },
+  {
+   "id": "haipailangzi",
+   "name": "海派浪子",
+   "title": "暴龍・冷笑天・董爺",
+   "faction": "longzu",
+   "tier": "A",
+   "look": "頭戴小紅帽，頸披白圍巾，標準黑社會大哥的裝扮；兵器是圍巾與招牌大旗「笑盡天下」，出場必帶四個小弟。（官方站存檔）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020"
+    },
+    {
+     "key": "m2",
+     "name": "笑盡天下",
+     "fx": "burst",
+     "color": "#ffd040",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "圍巾纏",
+     "fx": "slash",
+     "color": "#ffffff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "大旗掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 26
+  },
+  {
+   "id": "haipailangzi2",
+   "name": "海派浪子２",
+   "title": "董爺・冷笑天・墨鏡西裝版",
+   "faction": "longzu",
+   "tier": "B",
+   "look": "中西混搭的摩登黑幫老大造型：天宇首位戴墨鏡的角色，黑色墨鏡配禮帽／紳士帽；白色西裝或披風大衣，後期也有紫白色系的華麗武俠混搭服；偶頭線條剛毅帥氣，摘下墨鏡時眼神冷峻；大步跨行，身旁跟著墨鏡小弟拉旗幟。（使用者提供的描述）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020"
+    },
+    {
+     "key": "m2",
+     "name": "摘墨鏡",
+     "fx": "burst",
+     "color": "#ffffff",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "董爺排場",
+     "fx": "aura",
+     "color": "#c080ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m4",
+     "name": "笑盡天下",
+     "fx": "rain",
+     "color": "#ffd040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "大旗掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "m4": {
+      "row": 6,
+      "frames": 9
+     },
+     "guard": {
+      "row": 7,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 8,
+      "frames": 9
+     },
+     "death": {
+      "row": 9,
+      "frames": 9
+     },
+     "victory": {
+      "row": 10,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 27
+  },
+  {
+   "id": "haipailangzi3",
+   "name": "海派浪子３",
+   "title": "董爺・冷笑天・年輕帥氣版",
+   "faction": "longzu",
+   "tier": "B",
+   "look": "中西混搭的摩登黑幫老大造型：天宇首位戴墨鏡的角色，黑色墨鏡配禮帽／紳士帽；白色西裝或披風大衣，後期也有紫白色系的華麗武俠混搭服；偶頭線條剛毅帥氣，摘下墨鏡時眼神冷峻；大步跨行，身旁跟著墨鏡小弟拉旗幟。此版依海派浪子２重新設計，更年輕、更帥氣。（使用者提供的描述）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "夜龍一炬",
+     "fx": "qi",
+     "color": "#ff6020"
+    },
+    {
+     "key": "m2",
+     "name": "摘墨鏡",
+     "fx": "burst",
+     "color": "#ffffff",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "董爺排場",
+     "fx": "aura",
+     "color": "#c080ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m4",
+     "name": "笑盡天下",
+     "fx": "rain",
+     "color": "#ffd040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "大旗掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "m4": {
+      "row": 6,
+      "frames": 9
+     },
+     "guard": {
+      "row": 7,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 8,
+      "frames": 9
+     },
+     "death": {
+      "row": 9,
+      "frames": 9
+     },
+     "victory": {
+      "row": 10,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 28
+  },
+  {
+   "id": "shangguancanxin",
+   "name": "上官殘心",
+   "title": "怒雨飛龍・兩卷書之子",
+   "faction": "longzu",
+   "tier": "B",
+   "look": "獨臂（幼年被天皇練穿山指誤傷）；戲迷稱「雨男」。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "怒雨飛龍",
+     "fx": "rain",
+     "color": "#80b0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "殘心一劍",
+     "fx": "slash",
+     "color": "#c0d8ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "單手劍",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 29
+  },
+  {
+   "id": "buxiangseng",
+   "name": "不像僧",
+   "title": "圓龍・慈悲狂人",
+   "faction": "longzu",
+   "tier": "A",
+   "look": "慈眉善目的年輕和尚，背圓月雙環。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "圓月雙環",
+     "fx": "throw",
+     "color": "#ffe080",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "慈悲狂",
+     "fx": "burst",
+     "color": "#ffd0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "雙環擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 30
+  },
+  {
+   "id": "alanduo",
+   "name": "阿蘭多",
+   "title": "憨龍",
+   "faction": "longzu",
+   "tier": "A",
+   "look": "憨厚自信的大個子少年，背一支紫電鎚。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "紫電鎚",
+     "fx": "burst",
+     "color": "#b060ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "憨龍衝",
+     "fx": "qi",
+     "color": "#d080ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "鎚擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 31
+  },
+  {
+   "id": "heianmingzun",
+   "name": "黑暗冥尊",
+   "title": "陰界之首・三尊之一",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "身體沒有殘缺（七大先天數人肢體有損）；兵器乾坤弓（新天宇版）。其餘外觀依身分設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "殘體七絕",
+     "fx": "slash",
+     "color": "#c03040"
+    },
+    {
+     "key": "m2",
+     "name": "乾坤弓",
+     "fx": "qi",
+     "color": "#ff4060",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "冥界降臨",
+     "fx": "aura",
+     "color": "#601020",
+     "src": "自擬"
+    }
+   ],
+   "attack": "冥掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 32
+  },
+  {
+   "id": "zhiwangren",
+   "name": "織網人",
+   "title": "陰界七大先天・八卦羅帳",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "破殼取肉",
+     "fx": "slash",
+     "color": "#d0c0ff"
+    },
+    {
+     "key": "m2",
+     "name": "八卦羅帳",
+     "fx": "burst",
+     "color": "#ffffff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蛛爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 33
+  },
+  {
+   "id": "lianwuxing",
+   "name": "臉無形",
+   "title": "陰界七大先天・本名南宮秋（兩卷書的臥底）",
+   "faction": "yinjie",
+   "tier": "B",
+   "look": "天生不全的臉孔（PTT 論皇心得）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "無形掌",
+     "fx": "qi",
+     "color": "#a0a0c0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "易容",
+     "fx": "aura",
+     "color": "#e0e0f0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "暗掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 34
+  },
+  {
+   "id": "duzhoutoulu",
+   "name": "毒咒頭顱",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "毒咒",
+     "fx": "qi",
+     "color": "#60ff60",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "頭顱飛擊",
+     "fx": "throw",
+     "color": "#80c040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "頭槌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 35
+  },
+  {
+   "id": "yinyangbian",
+   "name": "陰陽邊",
+   "title": "陰界七大先天（勾魂子）",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計為黑白半邊。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "勾魂",
+     "fx": "throw",
+     "color": "#e0e0e0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "陰陽轉",
+     "fx": "burst",
+     "color": "#808080",
+     "src": "自擬"
+    }
+   ],
+   "attack": "勾魂鉤",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 36
+  },
+  {
+   "id": "zhibuquan",
+   "name": "肢不全",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計為殘肢武者。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "殘肢爪",
+     "fx": "slash",
+     "color": "#c08060",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "殘體",
+     "fx": "aura",
+     "color": "#a04030",
+     "src": "自擬"
+    }
+   ],
+   "attack": "鐵爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 37
+  },
+  {
+   "id": "shamo",
+   "name": "沙魔",
+   "title": "陰界七大先天",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "穿沙破魂",
+     "fx": "qi",
+     "color": "#e0c080"
+    },
+    {
+     "key": "m2",
+     "name": "沙暴",
+     "fx": "burst",
+     "color": "#c0a060",
+     "src": "自擬"
+    }
+   ],
+   "attack": "沙掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 38
+  },
+  {
+   "id": "youfuyeying",
+   "name": "幽浮夜影",
+   "title": "陰界主持",
+   "faction": "yinjie",
+   "tier": "B",
+   "look": "初登場為「光型」；冥尊被禁期間守護陰界，深愛地獄花。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "幽浮光影",
+     "fx": "qi",
+     "color": "#a0d0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "夜影",
+     "fx": "aura",
+     "color": "#304080",
+     "src": "自擬"
+    }
+   ],
+   "attack": "影擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 39
+  },
+  {
+   "id": "tubaijie",
+   "name": "屠百節",
+   "title": "魔蛇至尊・毒蛇門之首・三尊之一",
+   "faction": "yinjie",
+   "tier": "B",
+   "look": "被弟弟陷害，失去武功與容貌，被插入玉鯨刺，只能吸食人腦為生；臨死前玉鯨刺解除，恢復原本俊俏外貌。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "魔蛇吞天",
+     "fx": "qi",
+     "color": "#60c060",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "玉鯨刺",
+     "fx": "burst",
+     "color": "#c0ffe0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蛇爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 40
+  },
+  {
+   "id": "banjiezhizun",
+   "name": "半截至尊",
+   "title": "十重天之主・黑蟒的養父",
+   "faction": "yinjie",
+   "tier": "B",
+   "look": "早年被龍之尊斷去雙足（一說斬去半身，以蛇行龍椅代步）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "十重天",
+     "fx": "burst",
+     "color": "#a040c0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "蛇行",
+     "fx": "qi",
+     "color": "#8040a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蛇椅撞",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 41
+  },
+  {
+   "id": "wufangjun",
+   "name": "五方君",
+   "title": "精刀通劍・巨劍闕之主・第二代銀面劍帝",
+   "faction": "yinjie",
+   "tier": "A",
+   "look": "為破千影一字刀毀去雙眼，裝上「碧眼真珠」；出場有影罩；後成為第二代銀面劍帝。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "魔劍貫中三式",
+     "fx": "slash",
+     "color": "#a060ff"
+    },
+    {
+     "key": "m2",
+     "name": "旋氣四刀流",
+     "fx": "burst",
+     "color": "#c0c0ff"
+    },
+    {
+     "key": "m3",
+     "name": "碧眼真珠",
+     "fx": "aura",
+     "color": "#40ff90",
+     "src": "自擬"
+    }
+   ],
+   "attack": "刀劍雙擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 42
+  },
+  {
+   "id": "banyemingdao",
+   "name": "半夜名刀",
+   "title": "刀劍金三角・黑夜中的快刀",
+   "faction": "yinjie",
+   "tier": "C",
+   "look": "外觀未找到，依「黑夜快刀」設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "流星半月斬",
+     "fx": "slash",
+     "color": "#c0d0ff"
+    },
+    {
+     "key": "m2",
+     "name": "扣斬刀手",
+     "fx": "slash",
+     "color": "#8090c0"
+    }
+   ],
+   "attack": "快刀",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 43
+  },
+  {
+   "id": "qiandaohan",
+   "name": "千道寒",
+   "title": "道聖・三聖之一",
+   "faction": "sansheng",
+   "tier": "B",
+   "look": "臉有蝴蝶刺青；護身寶物六識拂塵；最後失明、截手、斷足。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四象歸一",
+     "fx": "burst",
+     "color": "#80ffd0"
+    },
+    {
+     "key": "m2",
+     "name": "六識拂塵",
+     "fx": "slash",
+     "color": "#e0f0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拂塵",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 44
+  },
+  {
+   "id": "jinhuilian",
+   "name": "金慧蓮",
+   "title": "佛聖・三聖之一・兩卷書之徒",
+   "faction": "sansheng",
+   "tier": "C",
+   "look": "外觀未找到，依佛聖身分設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "如來開光",
+     "fx": "burst",
+     "color": "#ffe080"
+    },
+    {
+     "key": "m2",
+     "name": "釋迦金卍",
+     "fx": "qi",
+     "color": "#ffd040"
+    },
+    {
+     "key": "m3",
+     "name": "佛光普照",
+     "fx": "rain",
+     "color": "#fff0b0"
+    }
+   ],
+   "attack": "佛掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 45
+  },
+  {
+   "id": "wenguantian",
+   "name": "文冠天",
+   "title": "儒聖・三聖之一・兩卷書之徒",
+   "faction": "sansheng",
+   "tier": "B",
+   "look": "手搖羽扇，文質彬彬。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "儒光普照",
+     "fx": "burst",
+     "color": "#c0ffc0"
+    },
+    {
+     "key": "m2",
+     "name": "儒道傳音",
+     "fx": "qi",
+     "color": "#e0ffe0"
+    }
+   ],
+   "attack": "羽扇",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 46
+  },
+  {
+   "id": "tianhuang",
+   "name": "中嶽天皇",
+   "title": "五皇最強・人稱「不敗」",
+   "faction": "sansheng",
+   "tier": "B",
+   "look": "面貌俊秀，舉止溫文；無姓名，隱士出身（後敗於盲三少而失明）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "穿山指",
+     "fx": "qi",
+     "color": "#ffe060"
+    },
+    {
+     "key": "m2",
+     "name": "中嶽不敗",
+     "fx": "aura",
+     "color": "#fff0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "指勁",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 47
+  },
+  {
+   "id": "guhuang",
+   "name": "八世古皇",
+   "title": "東嶽・殷無邪・統領古皇朝・第一代銀面劍帝",
+   "faction": "sansheng",
+   "tier": "A",
+   "look": "長相奇特、禿眼蓄鬍的中年老頭，行事謹慎；被困時衣衫襤褸。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "吸元石磨",
+     "fx": "burst",
+     "color": "#c0a060"
+    },
+    {
+     "key": "m2",
+     "name": "破霞秘笈",
+     "fx": "qi",
+     "color": "#ff9060"
+    }
+   ],
+   "attack": "石磨擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 48
+  },
+  {
+   "id": "minghuang",
+   "name": "數理命皇",
+   "title": "西嶽・香九齡・上官殘心之師",
+   "faction": "sansheng",
+   "tier": "C",
+   "look": "以模糊身影初現；持梵天命盤。其餘依身分設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "梵天命盤",
+     "fx": "burst",
+     "color": "#e0d080"
+    },
+    {
+     "key": "m2",
+     "name": "召皇令",
+     "fx": "qi",
+     "color": "#ffe0a0"
+    }
+   ],
+   "attack": "命盤擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 49
+  },
+  {
+   "id": "linhuang",
+   "name": "鱗皇孤獨毒",
+   "title": "北嶽・毒蛇門創立者",
+   "faction": "sansheng",
+   "tier": "C",
+   "look": "外觀未找到；狂放不羈，曾被冰封於千年雪根。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "鱗皇毒爪",
+     "fx": "slash",
+     "color": "#60d080",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "千年雪根",
+     "fx": "burst",
+     "color": "#c0f0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "鱗爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 50
+  },
+  {
+   "id": "dihuang",
+   "name": "太陰地皇萬里疆",
+   "title": "南嶽・掌太陰門",
+   "faction": "sansheng",
+   "tier": "C",
+   "look": "真身外觀未找到（假地皇伏駝：外表猥瑣、頭頂髮髻）。依身分設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "太陰掌",
+     "fx": "qi",
+     "color": "#a0b0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "萬里疆土",
+     "fx": "burst",
+     "color": "#c0a070",
+     "src": "自擬"
+    }
+   ],
+   "attack": "地掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 51
+  },
+  {
+   "id": "aisanqian",
+   "name": "愛三千",
+   "title": "男奴・三千總門之主",
+   "faction": "sansheng",
+   "tier": "A",
+   "look": "陰陽同體，身為男性卻做女裝打扮，風情萬種，煙視媚行（布袋戲百科）。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "綾羅小擺",
+     "fx": "slash",
+     "color": "#ff90d0"
+    },
+    {
+     "key": "m2",
+     "name": "無竅之體",
+     "fx": "aura",
+     "color": "#ffc0e0"
+    }
+   ],
+   "attack": "綾羅掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 52
+  },
+  {
+   "id": "yusanqian",
+   "name": "慾三千",
+   "title": "貓姬・愛三千之妹・上官星之母",
+   "faction": "sansheng",
+   "tier": "C",
+   "look": "外觀未找到，依名號「貓姬」設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "貓爪",
+     "fx": "slash",
+     "color": "#ffd060",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "貓步",
+     "fx": "aura",
+     "color": "#c08040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "貓爪",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 53
+  },
+  {
+   "id": "xiuwanshi",
+   "name": "修萬世",
+   "title": "造雲麒麟・長生學府之主・藍霞之父",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "外觀未找到，依身分設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "造雲",
+     "fx": "burst",
+     "color": "#e0f0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "麒麟",
+     "fx": "qi",
+     "color": "#ffe0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "玉板擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 54
+  },
+  {
+   "id": "dengjian",
+   "name": "燈劍一盞孤",
+   "title": "衛家大少",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "外觀未找到；身體虛弱，拜武雙全學劍。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "一盞孤燈",
+     "fx": "qi",
+     "color": "#ffe090",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "孤劍",
+     "fx": "slash",
+     "color": "#e0e0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "劍擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 55
+  },
+  {
+   "id": "kehun",
+   "name": "刻魂石雕刀",
+   "title": "衛家二少",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "外觀未找到；學刀。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "刻魂",
+     "fx": "slash",
+     "color": "#c0b0a0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "石雕",
+     "fx": "burst",
+     "color": "#a09080",
+     "src": "自擬"
+    }
+   ],
+   "attack": "刀劈",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 56
+  },
+  {
+   "id": "mangsanshao",
+   "name": "盲三少",
+   "title": "衛家三少・盲園之主",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "為練「日月同光」而盲；被戲迷列為天宇美形角色之一。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "日月同光",
+     "fx": "burst",
+     "color": "#fff0a0"
+    },
+    {
+     "key": "m2",
+     "name": "日月並行",
+     "fx": "slash",
+     "color": "#e0e8ff"
+    }
+   ],
+   "attack": "劍擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 57
+  },
+  {
+   "id": "longzhizun",
+   "name": "龍之尊",
+   "title": "龍族之首・三尊之一",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到；優柔寡斷，先後收留天后與龍妃。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "純陽體",
+     "fx": "aura",
+     "color": "#ffd040"
+    },
+    {
+     "key": "m2",
+     "name": "龍尊天威",
+     "fx": "qi",
+     "color": "#ffb030",
+     "src": "自擬"
+    }
+   ],
+   "attack": "龍掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 58
+  },
+  {
+   "id": "miaoping",
+   "name": "絕命天后苗萍",
+   "title": "黑蟒之母・原為五方君愛人",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "絕命",
+     "fx": "slash",
+     "color": "#a040ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "天后令",
+     "fx": "burst",
+     "color": "#8020c0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "指甲刺",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 59
+  },
+  {
+   "id": "yujiaorong",
+   "name": "蟠日龍妃玉姣容",
+   "title": "一條龍之母",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "蟠日",
+     "fx": "burst",
+     "color": "#ffc040",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "彩雲",
+     "fx": "aura",
+     "color": "#ffd0a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "袖擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 60
+  },
+  {
+   "id": "chuxiaoyu",
+   "name": "楚小雨",
+   "title": "胭脂龍・九天霓虹・龍鯉鑾之主",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到；女性，作風強硬，身邊跟著兩名侍從。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "九天霓虹",
+     "fx": "slash",
+     "color": "#ff70c0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "胭脂雨",
+     "fx": "rain",
+     "color": "#ff90a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "劍擊",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 61
+  },
+  {
+   "id": "xiaotianzhen",
+   "name": "小天真",
+   "title": "破雲虬龍・彎月狐養大",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到（少年偶頭）；兵器虎骨彎鐮。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "破雲",
+     "fx": "qi",
+     "color": "#a0e0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "虬龍翻",
+     "fx": "slash",
+     "color": "#80c0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "鐮掃",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 62
+  },
+  {
+   "id": "heimang",
+   "name": "黑蟒",
+   "title": "屘龍・逆必殺・啞兒",
+   "faction": "longzu",
+   "tier": "C",
+   "look": "外觀未找到；初期是不能說話的啞兒，兵器千載蟒劍。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "四時劍譜",
+     "fx": "slash",
+     "color": "#80ff80"
+    },
+    {
+     "key": "m2",
+     "name": "千載蟒劍",
+     "fx": "qi",
+     "color": "#40a060"
+    }
+   ],
+   "attack": "蟒劍",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 63
+  },
+  {
+   "id": "lifanxingzhu",
+   "name": "離凡星主",
+   "title": "天外星系",
+   "faction": "houqi",
+   "tier": "C",
+   "look": "外觀未找到；說國語是最大特色，大智若愚、行事冷血。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "離凡",
+     "fx": "qi",
+     "color": "#c0c0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "星落",
+     "fx": "rain",
+     "color": "#e0e0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "星掌",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 64
+  },
+  {
+   "id": "yinhexing",
+   "name": "銀河行",
+   "title": "遊歷銀河三千年，一生從未動殺",
+   "faction": "houqi",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "銀河",
+     "fx": "aura",
+     "color": "#c0d0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "不殺",
+     "fx": "burst",
+     "color": "#ffffff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "杖點",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 65
+  },
+  {
+   "id": "huazhongren",
+   "name": "花中人",
+   "title": "神蝶的魂體・花之神",
+   "faction": "houqi",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "花之神",
+     "fx": "burst",
+     "color": "#ffa0d0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "落英",
+     "fx": "rain",
+     "color": "#ffc0e0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "花瓣",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 66
+  },
+  {
+   "id": "moxie",
+   "name": "魔蠍",
+   "title": "異流道主・神仙魔之魔",
+   "faction": "houqi",
+   "tier": "C",
+   "look": "外觀未找到，依名號設計。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "蠍尾",
+     "fx": "slash",
+     "color": "#ff3030",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "異流道",
+     "fx": "aura",
+     "color": "#800020",
+     "src": "自擬"
+    }
+   ],
+   "attack": "蠍尾鞭",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 67
+  },
+  {
+   "id": "lengaozhen",
+   "name": "冷傲真",
+   "title": "超人氣劍客",
+   "faction": "houqi",
+   "tier": "B",
+   "look": "身後拖著一台劍車；配劍是軟質「魚尾長劍」；落魄出場。（像素版以背負劍架代替劍車）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "劍車抽劍",
+     "fx": "throw",
+     "color": "#e0e0ff",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "魚尾長劍",
+     "fx": "slash",
+     "color": "#a0d0ff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "魚尾長劍",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 68
+  },
+  {
+   "id": "taiyangjiao",
+   "name": "太陽角",
+   "title": "出拳犀利",
+   "faction": "houqi",
+   "tier": "B",
+   "look": "第一尊加裝塑膠彎折手的戲偶；出拳犀利，出場前會先吊單槓暖身。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "太陽拳",
+     "fx": "qi",
+     "color": "#ff8030",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "角",
+     "fx": "slash",
+     "color": "#ffb040",
+     "src": "自擬"
+    }
+   ],
+   "attack": "直拳",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "guard": {
+      "row": 5,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 9
+     },
+     "death": {
+      "row": 7,
+      "frames": 9
+     },
+     "victory": {
+      "row": 8,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 69
+  }
+ ]
+}
