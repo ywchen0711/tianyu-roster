@@ -271,6 +271,84 @@
    "thumb": 2
   },
   {
+   "id": "biao",
+   "name": "末路狂人彪",
+   "title": "時空五虎之首",
+   "faction": "changcheng",
+   "tier": "C",
+   "look": "黑衣、黑色長髮，戴墨鏡，雙手空空不帶兵器；像個不愛講話的黑道。（使用者提供的描述）時空五虎為首者，與虖、虓、虣、虒並稱時空長城最頂尖的殺手五人組。",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "末路一拳",
+     "fx": "burst",
+     "color": "#c0c0d0",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "狂人連打",
+     "fx": "slash",
+     "color": "#ff4040",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "無聲殺",
+     "fx": "aura",
+     "color": "#6040a0",
+     "src": "自擬"
+    }
+   ],
+   "attack": "重拳",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 3
+  },
+  {
    "id": "lanxia",
    "name": "藍霞卜萬年",
    "title": "時空長城軍師・甲魚十八智之首",
@@ -343,7 +421,7 @@
      }
     }
    },
-   "thumb": 3
+   "thumb": 4
   },
   {
    "id": "wuziran",
@@ -410,7 +488,7 @@
      }
     }
    },
-   "thumb": 4
+   "thumb": 5
   },
   {
    "id": "sansetianluo",
@@ -476,7 +554,7 @@
      }
     }
    },
-   "thumb": 5
+   "thumb": 6
   },
   {
    "id": "wuhu",
@@ -543,7 +621,7 @@
      }
     }
    },
-   "thumb": 6
+   "thumb": 7
   },
   {
    "id": "guantianying",
@@ -609,7 +687,7 @@
      }
     }
    },
-   "thumb": 7
+   "thumb": 8
   },
   {
    "id": "wuchijun",
@@ -684,7 +762,7 @@
      }
     }
    },
-   "thumb": 8
+   "thumb": 9
   },
   {
    "id": "busichong",
@@ -750,7 +828,7 @@
      }
     }
    },
-   "thumb": 9
+   "thumb": 10
   },
   {
    "id": "yueyinfeng",
@@ -816,7 +894,7 @@
      }
     }
    },
-   "thumb": 10
+   "thumb": 11
   },
   {
    "id": "yuzhongxiao",
@@ -882,7 +960,7 @@
      }
     }
    },
-   "thumb": 11
+   "thumb": 12
   },
   {
    "id": "bazhuazhang",
@@ -947,7 +1025,7 @@
      }
     }
    },
-   "thumb": 12
+   "thumb": 13
   },
   {
    "id": "qianshaoyi",
@@ -1024,7 +1102,7 @@
      }
     }
    },
-   "thumb": 13
+   "thumb": 14
   },
   {
    "id": "sancaigong",
@@ -1100,7 +1178,7 @@
      }
     }
    },
-   "thumb": 14
+   "thumb": 15
   },
   {
    "id": "qiubayue",
@@ -1167,7 +1245,7 @@
      }
     }
    },
-   "thumb": 15
+   "thumb": 16
   },
   {
    "id": "shendie",
@@ -1234,7 +1312,7 @@
      }
     }
    },
-   "thumb": 16
+   "thumb": 17
   },
   {
    "id": "zaotianbi",
@@ -1309,7 +1387,7 @@
      }
     }
    },
-   "thumb": 17
+   "thumb": 18
   },
   {
    "id": "zhenfo",
@@ -1387,7 +1465,7 @@
      }
     }
    },
-   "thumb": 18
+   "thumb": 19
   },
   {
    "id": "wudaosheng",
@@ -1462,7 +1540,7 @@
      }
     }
    },
-   "thumb": 19
+   "thumb": 20
   },
   {
    "id": "qiaobirenlang",
@@ -1538,7 +1616,7 @@
      }
     }
    },
-   "thumb": 20
+   "thumb": 21
   },
   {
    "id": "yihaohan",
@@ -1604,7 +1682,7 @@
      }
     }
    },
-   "thumb": 21
+   "thumb": 22
   },
   {
    "id": "yihaohan2",
@@ -1681,7 +1759,7 @@
      }
     }
    },
-   "thumb": 22
+   "thumb": 23
   },
   {
    "id": "zangshenmi",
@@ -1748,7 +1826,85 @@
      }
     }
    },
-   "thumb": 23
+   "thumb": 24
+  },
+  {
+   "id": "zangshenmi2",
+   "name": "藏神秘２",
+   "title": "情報販子・墨鏡版",
+   "faction": "zhengdao",
+   "tier": "C",
+   "look": "黑髮披散或紮成簡易髮髻，身穿帶有市井氣息的傳統長袍或短打服裝，戴墨鏡；隨性、狡猾、愛貪小便宜的情報販子形象。（使用者提供的描述）",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "藏頭露尾",
+     "fx": "aura",
+     "color": "#c0a060",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "一句一兩",
+     "fx": "throw",
+     "color": "#ffd040",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "墨鏡一閃",
+     "fx": "burst",
+     "color": "#ffffff",
+     "src": "自擬"
+    }
+   ],
+   "attack": "拍頭",
+   "sheet": {
+    "columns": 9,
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 8
+     },
+     "walk": {
+      "row": 1,
+      "frames": 8
+     },
+     "attack": {
+      "row": 2,
+      "frames": 9
+     },
+     "m1": {
+      "row": 3,
+      "frames": 9
+     },
+     "m2": {
+      "row": 4,
+      "frames": 9
+     },
+     "m3": {
+      "row": 5,
+      "frames": 9
+     },
+     "guard": {
+      "row": 6,
+      "frames": 9
+     },
+     "hurt": {
+      "row": 7,
+      "frames": 9
+     },
+     "death": {
+      "row": 8,
+      "frames": 9
+     },
+     "victory": {
+      "row": 9,
+      "frames": 9
+     }
+    }
+   },
+   "thumb": 25
   },
   {
    "id": "yitiaolong",
@@ -1825,7 +1981,7 @@
      }
     }
    },
-   "thumb": 24
+   "thumb": 26
   },
   {
    "id": "dongfangguxing",
@@ -1901,7 +2057,7 @@
      }
     }
    },
-   "thumb": 25
+   "thumb": 27
   },
   {
    "id": "haipailangzi",
@@ -1978,7 +2134,7 @@
      }
     }
    },
-   "thumb": 26
+   "thumb": 28
   },
   {
    "id": "haipailangzi2",
@@ -2066,7 +2222,7 @@
      }
     }
    },
-   "thumb": 27
+   "thumb": 29
   },
   {
    "id": "haipailangzi3",
@@ -2154,7 +2310,7 @@
      }
     }
    },
-   "thumb": 28
+   "thumb": 30
   },
   {
    "id": "shangguancanxin",
@@ -2221,7 +2377,7 @@
      }
     }
    },
-   "thumb": 29
+   "thumb": 31
   },
   {
    "id": "buxiangseng",
@@ -2288,7 +2444,7 @@
      }
     }
    },
-   "thumb": 30
+   "thumb": 32
   },
   {
    "id": "alanduo",
@@ -2355,7 +2511,7 @@
      }
     }
    },
-   "thumb": 31
+   "thumb": 33
   },
   {
    "id": "heianmingzun",
@@ -2432,7 +2588,7 @@
      }
     }
    },
-   "thumb": 32
+   "thumb": 34
   },
   {
    "id": "zhiwangren",
@@ -2498,7 +2654,7 @@
      }
     }
    },
-   "thumb": 33
+   "thumb": 35
   },
   {
    "id": "lianwuxing",
@@ -2565,7 +2721,7 @@
      }
     }
    },
-   "thumb": 34
+   "thumb": 36
   },
   {
    "id": "duzhoutoulu",
@@ -2632,7 +2788,7 @@
      }
     }
    },
-   "thumb": 35
+   "thumb": 37
   },
   {
    "id": "yinyangbian",
@@ -2699,7 +2855,7 @@
      }
     }
    },
-   "thumb": 36
+   "thumb": 38
   },
   {
    "id": "zhibuquan",
@@ -2766,7 +2922,7 @@
      }
     }
    },
-   "thumb": 37
+   "thumb": 39
   },
   {
    "id": "shamo",
@@ -2832,7 +2988,7 @@
      }
     }
    },
-   "thumb": 38
+   "thumb": 40
   },
   {
    "id": "youfuyeying",
@@ -2899,7 +3055,7 @@
      }
     }
    },
-   "thumb": 39
+   "thumb": 41
   },
   {
    "id": "tubaijie",
@@ -2966,7 +3122,7 @@
      }
     }
    },
-   "thumb": 40
+   "thumb": 42
   },
   {
    "id": "banjiezhizun",
@@ -3033,7 +3189,7 @@
      }
     }
    },
-   "thumb": 41
+   "thumb": 43
   },
   {
    "id": "wufangjun",
@@ -3109,7 +3265,7 @@
      }
     }
    },
-   "thumb": 42
+   "thumb": 44
   },
   {
    "id": "banyemingdao",
@@ -3174,7 +3330,7 @@
      }
     }
    },
-   "thumb": 43
+   "thumb": 45
   },
   {
    "id": "qiandaohan",
@@ -3240,7 +3396,7 @@
      }
     }
    },
-   "thumb": 44
+   "thumb": 46
   },
   {
    "id": "jinhuilian",
@@ -3315,7 +3471,7 @@
      }
     }
    },
-   "thumb": 45
+   "thumb": 47
   },
   {
    "id": "wenguantian",
@@ -3380,7 +3536,7 @@
      }
     }
    },
-   "thumb": 46
+   "thumb": 48
   },
   {
    "id": "tianhuang",
@@ -3446,7 +3602,7 @@
      }
     }
    },
-   "thumb": 47
+   "thumb": 49
   },
   {
    "id": "guhuang",
@@ -3511,7 +3667,7 @@
      }
     }
    },
-   "thumb": 48
+   "thumb": 50
   },
   {
    "id": "minghuang",
@@ -3576,7 +3732,7 @@
      }
     }
    },
-   "thumb": 49
+   "thumb": 51
   },
   {
    "id": "linhuang",
@@ -3643,7 +3799,7 @@
      }
     }
    },
-   "thumb": 50
+   "thumb": 52
   },
   {
    "id": "dihuang",
@@ -3710,7 +3866,7 @@
      }
     }
    },
-   "thumb": 51
+   "thumb": 53
   },
   {
    "id": "aisanqian",
@@ -3775,7 +3931,7 @@
      }
     }
    },
-   "thumb": 52
+   "thumb": 54
   },
   {
    "id": "yusanqian",
@@ -3842,7 +3998,7 @@
      }
     }
    },
-   "thumb": 53
+   "thumb": 55
   },
   {
    "id": "xiuwanshi",
@@ -3909,7 +4065,7 @@
      }
     }
    },
-   "thumb": 54
+   "thumb": 56
   },
   {
    "id": "dengjian",
@@ -3976,7 +4132,7 @@
      }
     }
    },
-   "thumb": 55
+   "thumb": 57
   },
   {
    "id": "kehun",
@@ -4043,7 +4199,7 @@
      }
     }
    },
-   "thumb": 56
+   "thumb": 58
   },
   {
    "id": "mangsanshao",
@@ -4108,7 +4264,7 @@
      }
     }
    },
-   "thumb": 57
+   "thumb": 59
   },
   {
    "id": "longzhizun",
@@ -4174,7 +4330,7 @@
      }
     }
    },
-   "thumb": 58
+   "thumb": 60
   },
   {
    "id": "miaoping",
@@ -4241,7 +4397,7 @@
      }
     }
    },
-   "thumb": 59
+   "thumb": 61
   },
   {
    "id": "yujiaorong",
@@ -4308,7 +4464,7 @@
      }
     }
    },
-   "thumb": 60
+   "thumb": 62
   },
   {
    "id": "chuxiaoyu",
@@ -4375,7 +4531,7 @@
      }
     }
    },
-   "thumb": 61
+   "thumb": 63
   },
   {
    "id": "xiaotianzhen",
@@ -4442,7 +4598,7 @@
      }
     }
    },
-   "thumb": 62
+   "thumb": 64
   },
   {
    "id": "heimang",
@@ -4507,7 +4663,7 @@
      }
     }
    },
-   "thumb": 63
+   "thumb": 65
   },
   {
    "id": "lifanxingzhu",
@@ -4574,7 +4730,7 @@
      }
     }
    },
-   "thumb": 64
+   "thumb": 66
   },
   {
    "id": "yinhexing",
@@ -4641,7 +4797,7 @@
      }
     }
    },
-   "thumb": 65
+   "thumb": 67
   },
   {
    "id": "huazhongren",
@@ -4708,7 +4864,7 @@
      }
     }
    },
-   "thumb": 66
+   "thumb": 68
   },
   {
    "id": "moxie",
@@ -4775,7 +4931,7 @@
      }
     }
    },
-   "thumb": 67
+   "thumb": 69
   },
   {
    "id": "lengaozhen",
@@ -4842,7 +4998,7 @@
      }
     }
    },
-   "thumb": 68
+   "thumb": 70
   },
   {
    "id": "taiyangjiao",
@@ -4909,7 +5065,7 @@
      }
     }
    },
-   "thumb": 69
+   "thumb": 71
   }
  ]
 }

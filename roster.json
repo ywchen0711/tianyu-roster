@@ -147,6 +147,42 @@
    ]
   },
   {
+   "id": "biao",
+   "name": "末路狂人彪",
+   "title": "時空五虎之首",
+   "faction": "changcheng",
+   "tier": "C",
+   "pixellab": "33808af9-5f46-443b-a230-92cfe21b5c09",
+   "look": "黑衣、黑色長髮，戴墨鏡，雙手空空不帶兵器；像個不愛講話的黑道。（使用者提供的描述）時空五虎為首者，與虖、虓、虣、虒並稱時空長城最頂尖的殺手五人組。",
+   "attack": "重拳",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "末路一拳",
+     "fx": "burst",
+     "color": "#c0c0d0",
+     "action": "plants his feet and throws one brutal straight punch, a grey shockwave bursts out from the fist",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "狂人連打",
+     "fx": "slash",
+     "color": "#ff4040",
+     "action": "steps in and unleashes a rapid flurry of punches, fists blurring, ending with a hard elbow",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "無聲殺",
+     "fx": "aura",
+     "color": "#6040a0",
+     "action": "silently dashes forward in a dark blur and strikes with a knife-hand chop, then stands still without a word",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
    "id": "lanxia",
    "name": "藍霞卜萬年",
    "title": "時空長城軍師・甲魚十八智之首",
@@ -782,6 +818,42 @@
      "fx": "throw",
      "color": "#d0b060",
      "action": "takes a swig from the gourd and sprays a mist forward, laughing",
+     "src": "自擬"
+    }
+   ]
+  },
+  {
+   "id": "zangshenmi2",
+   "name": "藏神秘２",
+   "title": "情報販子・墨鏡版",
+   "faction": "zhengdao",
+   "tier": "C",
+   "pixellab": "cd54cc48-7adc-4b32-8fa7-d6ce6c21ab80",
+   "look": "黑髮披散或紮成簡易髮髻，身穿帶有市井氣息的傳統長袍或短打服裝，戴墨鏡；隨性、狡猾、愛貪小便宜的情報販子形象。（使用者提供的描述）",
+   "attack": "拍頭",
+   "moves": [
+    {
+     "key": "m1",
+     "name": "藏頭露尾",
+     "fx": "aura",
+     "color": "#c0a060",
+     "action": "ducks and vanishes in a puff of smoke, then pops back up grinning",
+     "src": "自擬"
+    },
+    {
+     "key": "m2",
+     "name": "一句一兩",
+     "fx": "throw",
+     "color": "#ffd040",
+     "action": "rubs his fingers together greedily, then flicks a spinning gold coin forward like a dart",
+     "src": "自擬"
+    },
+    {
+     "key": "m3",
+     "name": "墨鏡一閃",
+     "fx": "burst",
+     "color": "#ffffff",
+     "action": "pushes up the round sunglasses with one finger, the lenses flash with a blinding glint of light, and he smirks slyly",
      "src": "自擬"
     }
    ]
